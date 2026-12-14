@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Apex 黃金 分批四倉 · 實盤監控</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;background:#0b0f17;color:#e5e7eb}
+a{color:#60a5fa;text-decoration:none}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 20px;background:#0b0f17ee;border-bottom:1px solid #1f2937}
+header b{color:#93c5fd}main{max-width:1100px;margin:0 auto;padding:16px}
+section{margin-bottom:14px}.card{background:#111827;border:1px solid #1f2937;border-radius:14px;padding:16px}
+.hero{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,#111827,#0f2544);border:1px solid #1e3a5f;border-radius:14px;padding:18px}
+h1{margin:0 0 4px;font-size:22px}h2{margin:0 0 12px;font-size:16px}h3{font-size:14px;margin:0 0 8px;color:#93c5fd}
+.sub{color:#9ca3af;font-size:13px;margin-bottom:10px}
+.note{display:inline-block;margin:3px 0;padding:5px 10px;border:1px solid #854d0e;background:#1c1405;border-radius:8px;font-size:13px;color:#fde68a}
+.st{margin-top:10px;font-size:13px;color:#9ca3af}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#6b7280}
+.dot.win{background:#22c55e}.dot.neg{background:#ef4444}
+.big{display:flex;gap:26px;align-items:center}.big span{display:block;font-size:12px;color:#9ca3af}.big b{font-size:26px}
+.kgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(max-width:760px){.kgrid{grid-template-columns:repeat(2,1fr)}.big b{font-size:20px}}
+.k{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:10px 12px}.k span{font-size:12px;color:#9ca3af;display:block}
+.k b{font-size:20px;font-weight:700}.k i{font-style:normal}.k em{font-style:normal;font-size:12px;color:#eab308;margin-left:6px}
+.win{color:#4ade80}.neg{color:#f87171}.muted{color:#6b7280;font-size:12px;font-weight:400}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#9ca3af;font-weight:500;border-bottom:1px solid #1f2937;padding:7px 6px;white-space:nowrap}
+td{padding:8px 6px;border-bottom:1px solid #1a2230;vertical-align:top}td.pos{font-weight:700}
+.ul{font-size:13px;line-height:1.85;color:#cbd5e1;padding-left:20px;margin:6px 0}
+details summary{cursor:pointer;color:#9ca3af;font-size:13px;margin-top:10px}
+.sum{background:#131a26;border-left:4px solid #3b82f6;border-radius:8px;padding:10px 14px;margin-bottom:10px;font-size:14px;line-height:1.7}
+.ev{font-size:13px;padding:6px 2px;border-bottom:1px dashed #1f2937;color:#cbd5e1}.ev .tm{color:#9ca3af;margin-right:8px;font-variant-numeric:tabular-nums}
+.tg2{display:inline-block;font-size:11px;background:#1e293b;color:#93c5fd;border-radius:4px;padding:1px 6px;margin-right:6px}
+.btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:8px;background:#1d4ed8;color:#fff;font-size:13px}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.hd h2{margin:0 0 10px}
+.seg{display:flex;gap:6px;align-items:center}.seg button{background:#1f2937;color:#e5e7eb;border:1px solid #374151;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px}
+.seg button.on{background:#1d4ed8;border-color:#1d4ed8}.seg b{font-size:14px;min-width:70px;text-align:center}
+.cal{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.cal .h{text-align:center;color:#9ca3af;font-size:12px}
+.cal .c{min-height:76px;border:1px solid #1f2937;border-radius:8px;padding:6px;font-size:12px;background:#0f1520;color:#cbd5e1;display:block}
+.cal a.c:hover{border-color:#3b82f6}.cal .c.w{background:#0f2a1c;border-color:#14532d}.cal .c.l{background:#2a1114;border-color:#7f1d1d}
+.cal .c.t{outline:2px solid #3b82f6}.cal .c .d{color:#9ca3af;display:block}.cal .c.old .d{color:#4b5563}.cal .c b{display:block;font-size:14px;margin:2px 0}
+.cal .c .mf{color:#f87171}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.foot{font-size:12px;color:#6b7280;line-height:1.8;margin:10px 2px 30px}
+.modal{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;z-index:9}
+.modal>div{max-width:520px;margin:16px;background:#111827;border:1px solid #374151;border-radius:14px;padding:20px;font-size:14px;line-height:1.75}
+.modal h3{color:#fca5a5;font-size:16px}.modal button{width:100%;margin-top:10px;padding:10px;border:0;border-radius:8px;background:#2563eb;color:#fff;font-size:14px;cursor:pointer}
+svg text{font-size:11px;fill:#6b7280}
+</style></head><body>
+<header><b>◆ Apex 黃金 實盤監控</b><span class="muted">最後更新 12/14 21:16(台灣)· 下次約 12/14 22:00(H4 收盤)</span></header>
+<main>
+<section class="hero"><div><h1>Apex 黃金 分批四倉</h1>
+<div class="sub">MT5 · XAUUSD · 帳戶幣別 美分 · 統計自 2026-12-12(實盤 3 天)</div>
+<div class="note">💰 監控帳號以 50,000 美分 運行,績效 % 以 50,000 美分 計算 · 過去績效不代表未來表現</div>
+<div class="note">🛑 每張單進場就帶停損,停損設在防守位外</div>
+<div class="st"><i class="dot win"></i>運行中 · 等待機會 · 最後一筆程式紀錄 12/14 10:15</div></div>
+<div class="big"><div><span>累計</span><b class="win">+0.00%</b></div>
+<div><span>本月</span><b class="win">+0.00%</b></div>
+<div><span>今日</span><b class="win">+0.00%</b></div></div></section>
+<section class="kgrid"><div class="k"><span>帳戶淨值</span><b>50,000.00</b><em>美分</em></div><div class="k"><span>持倉浮動</span><b><i class="win">+0.00</i></b><em>美分</em></div><div class="k"><span>今日 (0 筆)</span><b><i class="win">+0.00</i></b><em>+0.00%</em></div><div class="k"><span>昨日</span><b><i class="win">+0.00</i></b><em>美分</em></div><div class="k"><span>本月</span><b><i class="win">+0.00</i></b><em>+0.00%</em></div><div class="k"><span>累計已平</span><b><i class="win">+0.00</i></b><em>+0.00%</em></div><div class="k"><span>今日最大浮虧</span><b><i class="neg">0.00</i></b><em>0.00%</em></div><div class="k"><span>最大浮虧(運行以來)</span><b><i class="neg">0.00</i></b><em>0.00%</em></div></section>
+<section class="card"><h2>目前持倉 <span class="muted">(每張單離出場目標還差多少)</span></h2><p class="muted">目前沒有持倉。</p>
+<details><summary>四張單各自怎麼出場</summary><ul class="ul">
+<li><b>第1單</b>:到停利價就出,先小賺落袋。</li><li><b>第2單</b>:價格走出一段後啟動移動停利,回吐一點就出。</li>
+<li><b>第3單</b>:到當天波幅的目標價出場;走出一半先把停損搬到保本。</li>
+<li><b>第4單</b>:不設停利,拿住等大行情;走出一段先把停損搬到保本。</li></ul></details></section>
+<section class="card"><h2>今天程式在想什麼 <span class="muted">12/14 交易日</span></h2>
+<div class="sum">今天程式判讀行情為「趨勢修整-高空低多(下)」;不做 美盤回調低點投機多單;到目前還沒有符合條件的進場機會,沒有下單;另外看到 2 次反轉 K 棒訊號,都因條件不足沒有做。</div><div class="ev"><span class="tm">07:00</span><span class="tg2">開盤判斷</span>今天的行情判讀:趨勢修整-高空低多(下)</div><div class="ev"><span class="tm">07:00</span><span class="tg2">今天不做</span>美盤回調低點投機多單</div><div class="ev"><span class="tm">07:00</span><span class="tg2">準備掛單</span>準備做多:突破口低點投機多單</div><div class="ev"><span class="tm">07:29</span><span class="tg2">今天不做</span>突破口高點投機空單:今天取消</div><div class="ev"><span class="tm">07:29</span><span class="tg2">今天不做</span>價格突破防守位 3740.08,起漲點這次不做</div><div class="ev"><span class="tm">08:30</span><span class="tg2">看到訊號但沒做</span>M30 出現轉空 K 棒(極值 3747.62),沒做</div><div class="ev"><span class="tm">09:17</span><span class="tg2">今天不做</span>大掃盤:這一側的破位策略作廢</div><div class="ev"><span class="tm">10:15</span><span class="tg2">看到訊號但沒做</span>M15 出現轉多 K 棒(極值 3703.66),沒做</div><a class="btn" href="days/2026-12-14.html">看今天完整說明(K 棒圖+每一個判斷)›</a></section>
+<section class="card"><div class="hd"><h2>累計已平倉盈虧</h2><div class="seg" id="rng"><button data-r="30">30 天</button><button data-r="90">90 天</button><button data-r="0" class="on">全部</button></div></div>
+<div id="curve"></div></section>
+<section class="card"><div class="hd"><h2>每日盈虧 <span class="muted">點日期看那天程式的完整說明</span></h2>
+<div class="seg"><button id="pm">上一月</button><b id="ml"></b><button id="nm">下一月</button></div></div>
+<div class="cal" id="cal"></div><div class="muted" style="margin-top:6px">灰字日期=統計開始前(另一個帳號),只提供說明頁、不算進績效。</div></section>
+<section class="card"><h2>每月報酬</h2><table><tr><th>月份</th><th>報酬率</th><th>已平倉盈虧</th><th>盈利天數</th></tr><tr><td colspan="4" class="muted">還沒有平倉紀錄</td></tr></table></section>
+<section class="card"><h2>策略說明</h2><div class="two"><div><h3>開單邏輯</h3><ol class="ul">
+<li>每天開盤先標出前一天的四個防守位(突破口高點/低點、美盤回調高點/低點),並判讀當天的盤型。</li>
+<li>價格回到防守位旁的領域才開始盯盤,確認訊號才進場;<b>永不追價</b>,成交價不會比原本的掛單價差。</li>
+<li>一天多、空各最多一次新單;被停損掃掉的方向當天不再做新單。</li>
+<li>位置、時間或盤型不符合的訊號一律不做,每天的「為什麼沒做」都寫在每日說明頁。</li></ol></div>
+<div><h3>出場與風險</h3><ol class="ul">
+<li>每次進場同一個價格分四張,第1單先落袋、第2單移動停利、第3單到日波幅目標、第4單留著等大行情。</li>
+<li>每張單進場就帶停損(設在防守位外),停損隨單送到券商端。</li>
+<li>價格走出一段後,停損搬到保本。</li>
+<li>連續停損仍會虧損;本頁數據為單一帳戶的實盤紀錄,不代表未來績效。</li></ol></div></div></section>
+<div class="foot">資料來源:MT5 實盤帳戶(帳號不公開)與 EA 程式紀錄。時間皆為台灣時間,交易日從 06:00 起算。每逢 H4 收盤、或有進場/出場時更新。
+外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;本頁僅說明程式運作,不構成投資建議。</div>
+</main>
+<div id="warn" class="modal"><div><h3>投資風險警語</h3><p>外匯保證金及差價合約(CFD)交易採用槓桿操作,具有高度風險,可能導致損失超過原始投入資金,並非適合所有投資人。
+本頁所示數據為特定帳戶之歷史交易紀錄,僅供參考,不代表未來績效,亦不構成任何投資建議。</p><button onclick="document.getElementById('warn').style.display='none';sessionStorage.w=1">我已了解,繼續瀏覽</button></div></div>
+<script>const D={"cal": {"2026-12-07": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 0, "entry": 0}, "2026-12-08": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 620.1, "entry": 1}, "2026-12-09": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": -136.89, "entry": 0}, "2026-12-10": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 0, "entry": 0}, "2026-12-11": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 0, "entry": 0}, "2026-12-14": {"pnl": 0, "n": 0, "lots": 0, "mf": 0.0, "page": true, "counted": true, "logpnl": 0, "entry": 0}}, "curve": [["2026-12-12", 0.0], ["2026-12-13", 0.0], ["2026-12-14", 0.0]], "today": "2026-12-14"};
+if(sessionStorage.w)document.getElementById('warn').style.display='none';
+const fmt=(x)=>(x>=0?'+':'')+x.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+function curve(r){const el=document.getElementById('curve');let c=D.curve;if(r>0)c=c.slice(-r);
+ if(!c.length){el.innerHTML='<p class="muted">還沒有資料</p>';return}
+ const W=1000,H=260,L=50,R=10,T=10,B=26,ys=c.map(p=>p[1]);let lo=Math.min(0,...ys),hi=Math.max(0,...ys);if(hi-lo<1){hi+=1;lo-=1}
+ const X=i=>L+(c.length<2?0:i/(c.length-1))*(W-L-R),Y=v=>T+(hi-v)/(hi-lo)*(H-T-B);
+ let s=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
+ for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1f2937"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${Math.round(v)}</text>`}
+ const pts=c.map((p,i)=>`${X(i)},${Y(p[1])}`).join(' ');
+ s+=`<polygon points="${X(0)},${Y(lo)} ${pts} ${X(c.length-1)},${Y(lo)}" fill="#3b82f6" opacity=".15"/><polyline points="${pts}" fill="none" stroke="#3b82f6" stroke-width="2"/>`;
+ [0,Math.floor((c.length-1)/2),c.length-1].forEach((i,j)=>{s+=`<text x="${X(i)}" y="${H-6}" text-anchor="${['start','middle','end'][j]}">${c[i][0]}</text>`});
+ el.innerHTML=s+'</svg>'}
+document.querySelectorAll('#rng button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rng button').forEach(x=>x.classList.remove('on'));b.classList.add('on');curve(+b.dataset.r)});
+curve(0);
+let cur=new Date(D.today+'T00:00:00');cur.setDate(1);
+function cal(){const y=cur.getFullYear(),m=cur.getMonth();document.getElementById('ml').textContent=`${y}-${String(m+1).padStart(2,'0')}`;
+ let h='週一 週二 週三 週四 週五'.split(' ').map(x=>`<div class="h">${x}</div>`).join('');
+ const first=new Date(y,m,1);let pad=(first.getDay()+6)%7;if(pad<5)h+='<div></div>'.repeat(pad);
+ const n=new Date(y,m+1,0).getDate();
+ for(let d=1;d<=n;d++){const dt=new Date(y,m,d),wd=dt.getDay();if(wd==0||wd==6)continue;
+  const k=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,v=D.cal[k];let cls='c',body='';
+  if(v){if(!v.counted){cls+=' old';body=v.page?`<span class="muted">說明頁${v.entry?' · 有進場':''}</span>`:''}
+   else{const p=v.pnl||0;if(v.n){cls+=p>=0?' w':' l';body=`<b class="${p>=0?'win':'neg'}">${fmt(p)}</b>`}else body='<b class="muted">0.00</b>';
+    if(v.mf!=null&&v.mf<0)body+=`<div class="mf">最大浮虧 ${fmt(v.mf)}</div>`;if(v.n)body+=`<div class="muted">${v.n} 筆 · ${v.lots.toFixed(2)} 手</div>`}}
+  if(k==D.today)cls+=' t';
+  h+=v&&v.page?`<a class="${cls}" href="days/${k}.html"><span class="d">${d}</span>${body}</a>`:`<div class="${cls}"><span class="d">${d}</span>${body}</div>`}
+ document.getElementById('cal').innerHTML=h}
+document.getElementById('pm').onclick=()=>{cur.setMonth(cur.getMonth()-1);cal()};
+document.getElementById('nm').onclick=()=>{cur.setMonth(cur.getMonth()+1);cal()};
+cal();
+</script></body></html>
