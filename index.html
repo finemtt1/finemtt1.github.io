@@ -44,6 +44,9 @@ details summary{cursor:pointer;color:#5f6368;font-size:13px;margin-top:10px}
 .cal .c.t{outline:2px solid #0b57d0}.cal .c .d{color:#5f6368;display:block}.cal .c.old .d{color:#9aa0a6}.cal .c b{display:block;font-size:14px;margin:2px 0}
 .cal .c .mf{color:#d32f2f}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:760px){.two{grid-template-columns:1fr}}
 .foot{font-size:12px;color:#6b7280;line-height:1.8;margin:10px 2px 30px}
+.lockcard{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid #c9ced6;border-left:4px solid #0b57d0;padding:14px 16px}
+.lockcard h2{margin:0 0 6px}.lockcard .btn{margin-top:0;font-size:14px;padding:10px 18px}
+.lk{display:inline-block;font-size:11px;font-weight:400;background:#fff3e0;color:#b45309;border:1px solid #f3c58a;border-radius:2px;padding:1px 6px;margin-left:6px;vertical-align:middle}
 .modal{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:9}
 .modal>div{max-width:520px;margin:16px;background:#fff;border:1px solid #c9ced6;padding:20px;font-size:14px;line-height:1.75}
 .modal h3{color:#c62828;font-size:16px}.modal button{width:100%;margin-top:10px;padding:10px;border:0;border-radius:2px;background:#0b57d0;color:#fff;font-size:14px;cursor:pointer}
@@ -51,7 +54,7 @@ details summary{cursor:pointer;color:#5f6368;font-size:13px;margin-top:10px}
 .tchart{margin:0 -4px}.zcard{background:none;border:0;padding:0;margin-top:14px}.zcard h2{font-size:14px}
 @media(max-width:700px){main{padding:8px}.card{padding:12px}.tchart{margin:0 -13px}.tchart .legend,.tchart .banner{margin-left:10px;margin-right:10px}.zcard .zgrid{margin:0 -13px}.zcard h2{padding:0}}
 </style></head><body>
-<header><b>Apex 黃金 實盤績效</b><span class="muted">最後更新 12/16 21:35(台灣)· 下次約 12/16 22:00(H4 收盤)</span></header>
+<header><b>Apex 黃金 實盤績效</b><span class="muted">最後更新 12/16 21:42(台灣)· 下次約 12/16 22:00(H4 收盤)</span></header>
 <main>
 <section class="hero"><div><h1>Apex 黃金 分批四倉</h1>
 <div class="sub">MT5 · XAUUSD · 帳戶幣別 美分 · 統計自 2026-12-12(實盤 5 天)</div>
@@ -61,6 +64,9 @@ details summary{cursor:pointer;color:#5f6368;font-size:13px;margin-top:10px}
 <div><span>本月</span><b class="neg">-2.64%</b></div>
 <div><span>今日</span><b class="neg">-2.64%</b></div></div></section>
 <section class="kgrid"><div class="k"><span>帳戶淨值</span><b>48,680.10</b><em>美分</em></div><div class="k"><span>持倉浮動</span><b><i class="win">+0.00</i></b><em>美分</em></div><div class="k"><span>今日 (10 筆)</span><b><i class="neg">-1,319.90</i></b><em>-2.64%</em></div><div class="k"><span>昨日</span><b><i class="win">+0.00</i></b><em>美分</em></div><div class="k"><span>本月</span><b><i class="neg">-1,319.90</i></b><em>-2.64%</em></div><div class="k"><span>累計已平</span><b><i class="neg">-1,319.90</i></b><em>-2.64%</em></div><div class="k"><span>今日最大浮虧</span><b><i class="neg">1,336.30</i></b><em>2.67%</em></div><div class="k"><span>最大浮虧(運行以來)</span><b><i class="neg">1,336.30</i></b><em>2.67%</em></div></section>
+<section class="lockcard"><div><h2>交易邏輯 <span class="lk">需授權</span></h2>
+<div class="sub" style="margin:0">每天程式怎麼判斷:今天的盤型與防守位、為什麼進場或不做、目前每張單離出場目標還差多少、每日完整說明。</div></div>
+<a class="btn" href="logic.html">開啟交易邏輯 ›</a></section>
 <section class="card"><div class="hd"><h2>累計已平倉盈虧</h2><div class="seg" id="rng"><button data-r="30">30 天</button><button data-r="90">90 天</button><button data-r="0" class="on">全部</button></div></div>
 <div id="curve"></div></section>
 <section class="card"><div class="hd"><h2>每日盈虧</h2>
@@ -68,7 +74,7 @@ details summary{cursor:pointer;color:#5f6368;font-size:13px;margin-top:10px}
 <div class="cal" id="cal"></div><div class="muted" style="margin-top:6px">灰字日期=統計開始前(另一個帳號),不算進績效。</div></section>
 <section class="card"><h2>每月報酬</h2><table><tr><th>月份</th><th>報酬率</th><th>已平倉盈虧</th><th>盈利天數</th></tr><tr><td>2026-12</td><td class="neg">-2.64%</td><td class="neg">-1,319.90</td><td>0 / 1 天</td></tr></table></section>
 <div class="foot">資料來源:MT5 實盤帳戶(帳號不公開)。時間皆為台灣時間,交易日從 06:00 起算。每逢 H4 收盤、或有進場/出場時更新。
-外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;本頁不構成投資建議。 · <a href="logic.html">交易邏輯(需解鎖)</a></div>
+外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;本頁不構成投資建議。</div>
 </main>
 <div id="warn" class="modal"><div><h3>投資風險警語</h3><p>外匯保證金及差價合約(CFD)交易採用槓桿操作,具有高度風險,可能導致損失超過原始投入資金,並非適合所有投資人。
 本頁所示數據為特定帳戶之歷史交易紀錄,僅供參考,不代表未來績效,亦不構成任何投資建議。</p><button onclick="document.getElementById('warn').style.display='none';sessionStorage.w=1">我已了解,繼續瀏覽</button></div></div>
