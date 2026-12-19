@@ -1,6 +1,8 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>XAssault-Ultra · 實盤績效</title><style>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>XAssault-Ultra · 實盤績效</title><style>
 .chart{width:100%;height:auto;display:block}.ax{font-size:11px;fill:#5f6368}.lv{font-size:11px;font-weight:700}.mkt{font-size:11.5px;font-weight:700}
-.no{font-size:10px;fill:#fff;font-weight:700}
+.no{font-size:11px;font-weight:700}.xt{font-size:11.5px;font-weight:700}.tagk{display:inline-block;width:16px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.dotk{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-2px}.evt{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}.evt th{text-align:left;color:#5f6368;font-weight:400;background:#f6f7f9;padding:6px 8px}.evt td{padding:5px 8px;border-bottom:1px solid #eef0f3;vertical-align:middle}.evt td:first-child{width:30px;line-height:0}.evt .t{color:#5f6368;width:56px}.evt .p{text-align:right;white-space:nowrap}.evt .h{color:#5f6368;padding-left:20px}.zp ol{list-style:none;padding-left:0!important}.zp li{display:flex;gap:6px}.zp li svg{flex:none;margin-top:2px}@media(max-width:700px){.evt .h{display:none}.evt td,.evt th{padding:5px 4px}}
 .banner{background:#fff8e1;border:1px solid #ecd48a;padding:8px 12px;margin:0 0 8px;font-size:14px;line-height:1.7}.banner ul{margin:2px 0 0;padding-left:20px}
 .legend{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:#5f6368;margin:8px 4px 0}
 .legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:4px}
@@ -11,105 +13,128 @@
 @media(max-width:700px){.ch-d{display:none}.ch-m{display:block}.ch-m .lv{font-size:12px}.ch-m .ax{font-size:11px}.ch-m .mkt{font-size:12px}
 .zp{border-left:0;border-right:0;padding:8px 0}.zp .zh,.zp ol{margin-left:10px;margin-right:10px}.zp ol{padding-left:20px}}
 
-*{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",Arial,sans-serif;background:#eef0f3;color:#1f2328;font-size:14px}
-a{color:#0b57d0;text-decoration:none}
-header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 20px;background:#fff;border-bottom:1px solid #c9ced6}
-header b{font-size:15px}main{max-width:1100px;margin:0 auto;padding:14px}
-section{margin-bottom:12px}.card{background:#fff;border:1px solid #c9ced6;border-radius:2px;padding:14px}
-.hero{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid #c9ced6;border-top:3px solid #0b57d0;padding:16px}
-h1{margin:0 0 4px;font-size:20px}h2{margin:0 0 12px;font-size:16px}h3{font-size:14px;margin:0 0 8px}
-.sub{color:#5f6368;font-size:13px;margin-bottom:8px}
-.note{display:block;margin:3px 0;font-size:13px;color:#37474f}
-.st{margin-top:10px;font-size:13px;color:#5f6368}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#9aa0a6}
-.dot.win{background:#1b873f}.dot.neg{background:#d32f2f}
-.big{display:flex;gap:26px;align-items:center}.big span{display:block;font-size:12px;color:#5f6368}.big b{font-size:26px}
-.kgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border:1px solid #c9ced6}@media(max-width:760px){.kgrid{grid-template-columns:repeat(2,1fr)}.big b{font-size:20px}}
-.k{padding:10px 12px;border-right:1px solid #eef0f3;border-bottom:1px solid #eef0f3}.k span{font-size:12px;color:#5f6368;display:block}
-.k b{font-size:19px;font-weight:700}.k i{font-style:normal}.k em{font-style:normal;font-size:12px;color:#9a7b00;margin-left:6px}
-.win{color:#1b873f}.neg{color:#d32f2f}.muted{color:#6b7280;font-size:12px;font-weight:400}
-.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:#5f6368;font-weight:400;background:#f6f7f9;border-bottom:1px solid #d5d9df;padding:7px 6px;white-space:nowrap}
-td{padding:8px 6px;border-bottom:1px solid #eef0f3;vertical-align:top}td.pos{font-weight:700}
-.ul{font-size:13px;line-height:1.85;color:#37474f;padding-left:20px;margin:6px 0}
-details summary{cursor:pointer;color:#5f6368;font-size:13px;margin-top:10px}
-.sum{background:#f6f8fb;border-left:3px solid #0b57d0;padding:10px 14px;margin-bottom:10px;font-size:14px;line-height:1.7}
-.ev{font-size:13px;padding:6px 2px;border-bottom:1px solid #eef0f3;color:#37474f}.ev .tm{color:#5f6368;margin-right:8px;font-variant-numeric:tabular-nums}
-.tg2{display:inline-block;font-size:11px;background:#eef0f3;color:#37474f;border-radius:2px;padding:1px 6px;margin-right:6px}
-.btn{display:inline-block;margin-top:12px;padding:8px 14px;border-radius:2px;background:#0b57d0;color:#fff;font-size:13px}
-.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.hd h2{margin:0 0 10px}
-.seg{display:flex;gap:6px;align-items:center}.seg button{background:#fff;color:#1f2328;border:1px solid #c9ced6;border-radius:2px;padding:5px 10px;cursor:pointer;font-size:12px}
-.seg button.on{background:#0b57d0;border-color:#0b57d0;color:#fff}.seg b{font-size:14px;min-width:70px;text-align:center}
-.cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.cal .h{text-align:center;color:#5f6368;font-size:12px}
-.cal .c{min-height:72px;border:1px solid #e3e6ea;padding:6px;font-size:12px;background:#fff;color:#1f2328;display:block}
-.cal a.c:hover{border-color:#0b57d0}.cal .c.w{background:#e8f5e9;border-color:#a5d6a7}.cal .c.l{background:#ffebee;border-color:#ef9a9a}
-.cal .c.t{outline:2px solid #0b57d0}.cal .c .d{color:#5f6368;display:block}.cal .c.old .d{color:#9aa0a6}.cal .c b{display:block;font-size:14px;margin:2px 0}
-.cal .c .mf{color:#d32f2f}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:760px){.two{grid-template-columns:1fr}}
-.foot{font-size:12px;color:#6b7280;line-height:1.8;margin:10px 2px 30px}
-.lockcard{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid #c9ced6;border-left:4px solid #0b57d0;padding:14px 16px}
-.lockcard h2{margin:0 0 6px}.lockcard .btn{margin-top:0;font-size:14px;padding:10px 18px}
-.lk{display:inline-block;font-size:11px;font-weight:400;background:#fff3e0;color:#b45309;border:1px solid #f3c58a;border-radius:2px;padding:1px 6px;margin-left:6px;vertical-align:middle}
-.modal{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:9}
-.modal>div{max-width:520px;margin:16px;background:#fff;border:1px solid #c9ced6;padding:20px;font-size:14px;line-height:1.75}
-.modal h3{color:#c62828;font-size:16px}.modal button{width:100%;margin-top:10px;padding:10px;border:0;border-radius:2px;background:#0b57d0;color:#fff;font-size:14px;cursor:pointer}
-#curve svg text{font-size:11px;fill:#5f6368}
-.tchart{margin:0 -4px}.zcard{background:none;border:0;padding:0;margin-top:14px}.zcard h2{font-size:14px}
-@media(max-width:700px){main{padding:8px}.card{padding:12px}.tchart{margin:0 -13px}.tchart .legend,.tchart .banner{margin-left:10px;margin-right:10px}.zcard .zgrid{margin:0 -13px}.zcard h2{padding:0}}
+:root{color-scheme:light;--ink:#1f2328;--ink2:#57606a;--line:#d8dde3;--soft:#f5f7f9;--pri:#0b57d0;--win:#1b7a3a;--neg:#c62828;--buy:#1d4ed8;--sell:#c01573}
+*{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",Arial,sans-serif;background:#eef1f4;color:var(--ink);font-size:14px;line-height:1.6;font-variant-numeric:tabular-nums}
+a{color:var(--pri);text-decoration:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:0 auto;padding:0 14px;display:flex;align-items:center;gap:18px;min-height:48px}
+.brand{font-size:15px}nav{display:flex;gap:4px;align-self:stretch}nav a{display:flex;align-items:center;padding:0 10px;color:var(--ink2);border-bottom:2px solid transparent}
+nav a.on{color:var(--pri);border-color:var(--pri);font-weight:700}.upd{margin-left:auto;font-size:12px;color:var(--ink2);text-align:right}.upd.old{color:#8a4b00;background:#fff3e0;border-radius:3px;padding:2px 8px}
+main{max-width:1080px;margin:0 auto;padding:14px}section{margin-bottom:12px}
+.card,.hero,.kgrid,.lockcard{background:#fff;border:1px solid var(--line);border-radius:6px}.card{padding:16px}
+h2{margin:0 0 12px;font-size:16px;line-height:1.4}h3{margin:0 0 6px;font-size:14px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:18px 16px}
+.big{font-size:44px;font-weight:700;line-height:1.15;letter-spacing:-.5px}.sub{font-size:13px;color:var(--ink2)}.sub b{color:var(--ink)}
+.h-r{font-size:12px;color:var(--ink2);text-align:right;line-height:1.8}.st{font-size:13px;color:var(--ink2)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#9aa0a6}.dot.win{background:var(--win)}.dot.neg{background:var(--neg)}
+.kgrid{display:grid;grid-template-columns:repeat(5,1fr);overflow:hidden}.k{padding:12px;border-left:1px solid var(--soft);min-width:0}
+.k b{display:block;font-size:18px;line-height:1.4}.k em{font-style:normal;font-size:12px;color:var(--ink2)}.l{display:block;font-size:12px;color:var(--ink2);font-weight:400}
+.win{color:var(--win)}.neg{color:var(--neg)}.zero{color:var(--ink2)}.muted{color:var(--ink2);font-size:12px;font-weight:400}p.muted{margin:8px 0 0}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.seg{display:flex;gap:6px;align-items:center}.seg button{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:5px 12px;min-height:32px;cursor:pointer;font:inherit;font-size:12px}
+.seg button.on{background:var(--pri);border-color:var(--pri);color:#fff}.seg b{min-width:70px;text-align:center}
+.lg{display:flex;gap:16px;font-size:12px;color:var(--ink2);flex-wrap:wrap}.lg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.curve{position:relative;touch-action:pan-y}.curve svg{display:block;width:100%}.curve text{font-size:11px;fill:var(--ink2)}
+.tip{position:absolute;top:4px;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:4px;padding:6px 9px;font-size:12px;white-space:nowrap;box-shadow:0 2px 8px #0002}
+.cal{display:grid;grid-template-columns:repeat(5,1fr) .9fr;gap:4px}.cal .h{text-align:center;color:var(--ink2);font-size:12px}
+.cal .c{min-height:64px;border:1px solid #e6e9ed;border-radius:4px;padding:5px 7px;font-size:12px;line-height:1.45;color:var(--ink);min-width:0}
+.cal a.c:hover{border-color:var(--pri)}.cal .w{background:#e9f5ec;border-color:#b5dcbf}.cal .x{background:#fdecec;border-color:#f1b8b8}.cal .t{box-shadow:inset 0 0 0 2px var(--pri)}
+.cal .d{color:var(--ink2);display:block}.cal .off .d{color:#a5acb3}.cal b{display:block;font-size:14px}.cal .wk{background:var(--soft);border-color:transparent}.cal .m{color:var(--ink2);font-size:11px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--ink2);font-weight:400;background:var(--soft);padding:7px 8px;white-space:nowrap}
+td{padding:8px;border-bottom:1px solid #edf0f3;vertical-align:top}.r{text-align:right}.nw{white-space:nowrap}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:3px;padding:1px 7px}.chip.buy{color:var(--buy);background:#e8eefd}.chip.sell{color:var(--sell);background:#fce8f3}
+.legs{display:flex;flex-wrap:wrap;gap:4px 6px}.leg{border:1px solid #e6e9ed;border-radius:3px;padding:1px 7px;font-size:12px;white-space:nowrap}.leg.on{border-style:dashed;border-color:#9aa0a6}.leg em{font-style:normal;color:var(--ink2);margin-left:4px}
+.pcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:10px}.pc{border:1px solid var(--line);border-left:3px solid var(--buy);border-radius:4px;padding:10px 12px}.pc.sell{border-left-color:var(--sell)}
+.pt{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pm{margin-left:auto;font-size:16px;font-weight:700}
+.pn{display:flex;gap:6px 18px;flex-wrap:wrap;margin-bottom:4px}.pn b{font-size:14px}
+.pb{position:relative;height:8px;background:#e9ecf0;border-radius:4px;margin:14px 0 12px}.pb s{position:absolute;top:0;height:8px}.pb .g{background:#8fcaa1}.pb .b{background:#eea3a3}
+i.t{display:inline-block;width:3px;height:14px;border-radius:1px;background:#1f2328}.pb i.t{position:absolute;top:-3px;margin-left:-1.5px}i.t.sl{background:var(--neg)}i.t.en{background:#7a828b}i.t.tg{background:#00897b}i.t.nw{width:10px;height:10px;border-radius:50%}.pb i.t.nw{top:-1px;margin-left:-5px;box-shadow:0 0 0 2px #fff}
+.key i.t{vertical-align:middle;margin:0 3px 0 8px}
+.sum{background:var(--soft);border-left:3px solid var(--pri);padding:10px 14px;margin-bottom:10px;line-height:1.7}
+.days{list-style:none;margin:0;padding:0;font-size:13px}.days li{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid #edf0f3}.days a{flex:none}.days span{color:var(--ink2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.ul{font-size:13px;line-height:1.85;padding-left:20px;margin:6px 0}
+summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:12px}
+.btn{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:4px;background:var(--pri);color:#fff;font-size:13px}
+.lockcard{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;color:var(--ink);margin-bottom:12px}.lockcard:hover{border-color:var(--pri)}.lockcard h2{margin:0}.lockcard .btn{margin:0;flex:none}
+.lk{font-size:11px;font-weight:400;background:#fff3e0;color:#8a4b00;border-radius:3px;padding:1px 6px;margin-left:4px;vertical-align:middle}
+.foot{font-size:12px;color:var(--ink2);line-height:1.8;margin:10px 2px 30px}
+.modal{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:9}.modal>div{max-width:520px;margin:16px;background:#fff;border-radius:6px;padding:20px;line-height:1.75}
+.modal h3{color:var(--neg);font-size:16px}.modal button{width:100%;margin-top:10px;padding:11px;border:0;border-radius:4px;background:var(--pri);color:#fff;font:inherit;cursor:pointer}
+@media(max-width:900px){.kgrid{grid-template-columns:repeat(3,1fr)}.k{border-top:1px solid var(--soft)}}
+@media(max-width:700px){main{padding:8px}.card{padding:12px}.bar{gap:8px;padding:0 10px}nav a{padding:0 6px}.upd{font-size:11px}.kgrid{grid-template-columns:repeat(2,1fr)}.h-r{text-align:left}.big{font-size:38px}
+.two{grid-template-columns:1fr}.pcs{grid-template-columns:1fr}.cal{grid-template-columns:repeat(5,1fr);gap:3px}.cal .wk{display:none}.cal .c{padding:4px;min-height:52px}.cal b{font-size:12px;letter-spacing:-.4px}.cal .m{display:none}
+.tchart{margin:0 -12px}.tchart .legend,.tchart .banner{margin-left:12px;margin-right:12px}.days li{display:block}.days a{display:block}
+.bt,.bt tbody{display:block}.bt tr{display:grid;grid-template-columns:auto auto 1fr;gap:2px 8px;padding:10px 0;border-bottom:1px solid #edf0f3}.bt tr:first-child{display:none}.bt td{border:0;padding:0;text-align:left}.bt td:nth-child(3){grid-column:1/3;grid-row:2}.bt td:nth-child(4){display:none}.bt td:nth-child(5){grid-column:1/4;grid-row:3}.bt td:nth-child(6){grid-column:3;grid-row:1/3;text-align:right}}
 </style></head><body>
-<header><b>XAssault-Ultra 實盤績效</b><span class="muted">最後更新 12/19 09:09(台灣)· 報價時間 12/19 05:56:59 · 開盤中每 10 分鐘更新</span></header>
+<header><div class="bar"><b class="brand">XAssault-Ultra</b><nav><a href="index.html" class=on>績效</a><a href="logic.html">交易邏輯</a></nav>
+<span class="upd" id="upd" data-t="1797660994" data-open="0">更新 12/19 14:16</span></div></header>
 <main>
-<section class="hero"><div><h1>XAssault-Ultra</h1>
-<div class="sub">MT5 · XAUUSD · 帳戶幣別 美分 · 統計自 2026-12-12(實盤 8 天)</div>
-<div class="note">監控帳號以 50,000 美分 運行,績效 % 以 50,000 美分 計算 · 過去績效不代表未來表現</div>
-<div class="st"><i class="dot win"></i>持倉中 2 張</div></div>
-<div class="big"><div><span>累計</span><b class="win">+0.98%</b></div>
-<div><span>本月</span><b class="win">+0.98%</b></div>
-<div><span>今日</span><b class="win">+0.00%</b></div></div></section>
-<section class="kgrid"><div class="k"><span>帳戶淨值</span><b>51,559.58</b><em>美分</em></div><div class="k"><span>持倉浮動</span><b><i class="win">+1,069.28</i></b><em>美分</em></div><div class="k"><span>今日 (0 筆)</span><b><i class="win">+0.00</i></b><em>+0.00%</em></div><div class="k"><span>昨日</span><b><i class="win">+916.10</i></b><em>美分</em></div><div class="k"><span>本月</span><b><i class="win">+490.30</i></b><em>+0.98%</em></div><div class="k"><span>累計已平</span><b><i class="win">+490.30</i></b><em>+0.98%</em></div><div class="k"><span>今日最大浮虧</span><b><i class="neg">0.00</i></b><em>0.00%</em></div><div class="k"><span>最大浮虧(運行以來)</span><b><i class="neg">1,336.30</i></b><em>2.67%</em></div></section>
-<section class="card"><div class="hd"><h2>累計已平倉盈虧</h2><div class="seg" id="rng"><button data-r="30">30 天</button><button data-r="90">90 天</button><button data-r="0" class="on">全部</button></div></div>
-<div id="curve"></div></section>
-<section class="card"><div class="hd"><h2>每日盈虧</h2>
-<div class="seg"><button id="pm">上一月</button><b id="ml"></b><button id="nm">下一月</button></div></div>
-<div class="cal" id="cal"></div><div class="muted" style="margin-top:6px">灰字日期=統計開始前(另一個帳號),不算進績效。</div></section>
-<section class="card"><h2>每月報酬</h2><table><tr><th>月份</th><th>報酬率</th><th>已平倉盈虧</th><th>盈利天數</th></tr><tr><td>2026-12</td><td class="win">+0.98%</td><td class="win">+490.30</td><td>2 / 3 天</td></tr></table></section>
-<section class="lockcard"><div><h2>交易邏輯 <span class="lk">需授權</span></h2>
-<div class="sub" style="margin:0">每天程式怎麼判斷:今天的盤型與防守位、為什麼進場或不做、目前每張單離出場目標還差多少、每日完整說明。</div></div>
-<a class="btn" href="logic.html">開啟交易邏輯 ›</a></section>
-<div class="foot">資料來源:MT5 實盤帳戶(帳號不公開)。時間皆為台灣時間,交易日從 06:00 起算。開盤中每 10 分鐘更新一次,有進場、出場或停損移動時提早更新;頁面開著會自動換成新版。
-外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;本頁不構成投資建議。</div>
-</main>
-<div id="warn" class="modal"><div><h3>投資風險警語</h3><p>外匯保證金及差價合約(CFD)交易採用槓桿操作,具有高度風險,可能導致損失超過原始投入資金,並非適合所有投資人。
-本頁所示數據為特定帳戶之歷史交易紀錄,僅供參考,不代表未來績效,亦不構成任何投資建議。</p><button onclick="document.getElementById('warn').style.display='none';sessionStorage.w=1">我已了解,繼續瀏覽</button></div></div>
-<script>const D={"cal": {"2026-12-07": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 0, "entry": 0}, "2026-12-08": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 620.1, "entry": 1}, "2026-12-09": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": -136.89, "entry": 0}, "2026-12-10": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 0, "entry": 0}, "2026-12-11": {"pnl": null, "n": 0, "lots": 0, "mf": null, "page": true, "counted": false, "logpnl": 0, "entry": 0}, "2026-12-14": {"pnl": 0, "n": 0, "lots": 0, "mf": 0.0, "page": true, "counted": true, "logpnl": 0, "entry": 0}, "2026-12-15": {"pnl": 0, "n": 0, "lots": 0, "mf": 0.0, "page": true, "counted": true, "logpnl": 0, "entry": 0}, "2026-12-16": {"pnl": -1319.9, "n": 10, "lots": 2.4, "mf": -1336.3, "page": true, "counted": true, "logpnl": -1319.9, "entry": 2}, "2026-12-17": {"pnl": 894.1, "n": 5, "lots": 1.2, "mf": -158.2, "page": true, "counted": true, "logpnl": 894.1, "entry": 1}, "2026-12-18": {"pnl": 916.1, "n": 10, "lots": 2.6, "mf": -18.6, "page": true, "counted": true, "logpnl": 916.1, "entry": 3}, "2026-12-19": {"pnl": 0, "n": 0, "lots": 0, "mf": 0.0, "page": false, "counted": true, "logpnl": 0, "entry": 0}}, "curve": [["2026-12-12", 0.0], ["2026-12-13", 0.0], ["2026-12-14", 0.0], ["2026-12-15", 0.0], ["2026-12-16", -1319.9], ["2026-12-17", -425.8], ["2026-12-18", 490.3], ["2026-12-19", 490.3]], "today": "2026-12-19"};
-if(sessionStorage.w)document.getElementById('warn').style.display='none';
-const fmt=(x)=>(x>=0?'+':'')+x.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
-function curve(r){const el=document.getElementById('curve');let c=D.curve;if(r>0)c=c.slice(-r);
- if(!c.length){el.innerHTML='<p class="muted">還沒有資料</p>';return}
- const W=1000,H=260,L=50,R=10,T=10,B=26,ys=c.map(p=>p[1]);let lo=Math.min(0,...ys),hi=Math.max(0,...ys);if(hi-lo<1){hi+=1;lo-=1}
- const X=i=>L+(c.length<2?0:i/(c.length-1))*(W-L-R),Y=v=>T+(hi-v)/(hi-lo)*(H-T-B);
- let s=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
- for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e6e8eb"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${Math.round(v)}</text>`}
- const pts=c.map((p,i)=>`${X(i)},${Y(p[1])}`).join(' ');
- s+=`<polygon points="${X(0)},${Y(lo)} ${pts} ${X(c.length-1)},${Y(lo)}" fill="#0b57d0" opacity=".08"/><polyline points="${pts}" fill="none" stroke="#0b57d0" stroke-width="2"/>`;
- [0,Math.floor((c.length-1)/2),c.length-1].forEach((i,j)=>{s+=`<text x="${X(i)}" y="${H-6}" text-anchor="${['start','middle','end'][j]}">${c[i][0]}</text>`});
- el.innerHTML=s+'</svg>'}
-document.querySelectorAll('#rng button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rng button').forEach(x=>x.classList.remove('on'));b.classList.add('on');curve(+b.dataset.r)});
-curve(0);
+<section class="hero"><div class="h-l"><div class="st"><i class="dot muted"></i>休市中 · 持倉中 1 張單</div>
+<div class="big win">+0.98%</div>
+<div class="sub">累計報酬率(已實現) · <b>+490.30</b> 美分</div></div>
+<div class="h-r"><div>MT5 · XAUUSD · 自 2026-12-14 起實盤 6 天</div>
+<div>百分比以本金 50,000 美分 計算</div><div>報價停在 12/19 05:56</div></div></section>
+<section class="kgrid"><div class="k"><span class="l">帳戶淨值</span><b>51,559.58</b><em>帳戶餘額+未實現損益</em></div><div class="k"><span class="l">帳戶餘額</span><b>50,490.30</b><em>只算已實現,已入袋的資金</em></div><div class="k"><span class="l">本月損益</span><b><span class="win">+490.30</span></b><em>+0.98%</em></div><div class="k"><span class="l">未實現損益</span><b><span class="win">+1,069.28</span></b><em>持倉中,剩 2 個倉位</em></div><div class="k" title="一張單=四個倉位;停損在同一個位置的加碼、對鎖單併入同一張單"><span class="l">交易單數</span><b>4</b><em>賺 1 · 賠 2 · 持倉中 1(已保本)</em></div></section>
+<section class="card"><div class="hd"><h2>資金曲線</h2><div class="seg" id="rng"><button data-r="7">7 天</button><button data-r="30">30 天</button><button data-r="0" class="on">全部</button></div></div>
+<div class="lg"><span><i style="background:#0b57d0"></i>已實現損益</span><span><i style="background:#b45309;height:2px"></i>含未實現損益</span></div>
+<div id="curve" class="curve"></div></section>
+<section class="card"><div class="hd"><h2>每日損益 <span class="muted" id="mt"></span></h2>
+<div class="seg"><button id="pm" aria-label="上一月">‹</button><b id="ml"></b><button id="nm" aria-label="下一月">›</button></div></div>
+<div class="cal" id="cal"></div><p class="muted">金額是當天的已實現損益(美分)。一張單=四個倉位,停損在同一個位置的加碼、對鎖單併入同一張單;一張單分兩天出場時,兩天都會列,合計只算一張。「最大浮虧」是當天持倉未實現虧損最多的時候。</p></section>
+<section class="card"><h2>每月報酬</h2><div class="tw"><table><tr><th>月份</th><th class="r">報酬率</th><th class="r">已實現損益</th><th class="r">賺錢天數</th><th class="r">最大回撤(已實現)</th></tr><tr><td class="nw">2026-12</td><td class="r"><span class="win">+0.98%</span></td><td class="r"><span class="win">+490.30</span></td><td class="r">2 / 3 天</td><td class="r">50,787.80 → 49,131.10<br><span class="muted">回調 1,656.70(3.26%) · 12/18 21:34</span></td></tr></table></div>
+<p class="muted">最大回撤(已實現):帳戶餘額從最高點,平倉後往下掉最多的一次;不含未實現損益與出入金。</p></section>
+<a class="lockcard" href="logic.html"><div><h2>交易邏輯 <span class="lk">需密碼</span></h2>
+<div class="sub">每張單現在的停損與出場目標、每張單的成績、進出場圖、為什麼沒做。</div></div><span class="btn">開啟 ›</span></a>
+<p class="foot">資料來源:MT5 實盤帳戶(帳號不公開)。時間皆為台灣時間,交易日從 06:00 起算。開盤中每 10 分鐘更新一次,有進場、出場或停損移動時提早更新;頁面開著會自動換成新版。<br>
+外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;過去績效不代表未來表現,本頁不構成投資建議。</p>
+<div id="warn" class="modal" role="dialog" aria-modal="true"><div><h3>投資風險警語</h3><p>外匯保證金及差價合約(CFD)交易採用槓桿操作,具有高度風險,可能導致損失超過原始投入資金,並非適合所有投資人。
+本頁所示數據為特定帳戶之歷史交易紀錄,僅供參考,不代表未來績效,亦不構成任何投資建議。</p><button id="ok">我已了解,繼續瀏覽</button></div></div></main>
+<script>
+(()=>{const e=document.getElementById('upd'),t0=e.textContent;const f=()=>{const m=Math.floor(Date.now()/60000-e.dataset.t/60);
+ const old=m>30;e.classList.toggle('old',old);e.textContent=!old?t0:e.dataset.open==='1'?`${t0} · 已經 ${m<120?m+' 分鐘':Math.floor(m/60)+' 小時'}沒有新資料`:`${t0} · 休市中`};
+f();setInterval(f,30000)})();
+const D={"cal": {"2026-12-14": {"pnl": 0.0, "n": 0, "o": [], "mf": 0.0, "page": true, "counted": true}, "2026-12-15": {"pnl": 0.0, "n": 0, "o": [], "mf": 0.0, "page": true, "counted": true}, "2026-12-16": {"pnl": -1319.9, "n": 10, "o": [0], "mf": -1336.3, "page": true, "counted": true}, "2026-12-17": {"pnl": 894.1, "n": 5, "o": [1], "mf": -158.2, "page": true, "counted": true}, "2026-12-18": {"pnl": 916.1, "n": 10, "o": [2, 3], "mf": -18.6, "page": true, "counted": true}, "2026-12-19": {"pnl": 0.0, "n": 0, "o": [], "mf": 0.0, "page": false, "counted": true}}, "curve": [["2026-12-14 06:00", 0.0, 0.0], ["2026-12-14 21:00", 0.0, 0.0], ["2026-12-14 22:00", 0.0, 0.0], ["2026-12-14 23:00", 0.0, 0.0], ["2026-12-15 00:00", 0.0, 0.0], ["2026-12-15 01:00", 0.0, 0.0], ["2026-12-15 02:00", 0.0, 0.0], ["2026-12-15 03:00", 0.0, 0.0], ["2026-12-15 04:00", 0.0, 0.0], ["2026-12-15 05:00", 0.0, 0.0], ["2026-12-15 06:00", 0.0, 0.0], ["2026-12-15 07:00", 0.0, 0.0], ["2026-12-15 08:00", 0.0, 0.0], ["2026-12-15 09:00", 0.0, 0.0], ["2026-12-15 10:00", 0.0, 0.0], ["2026-12-15 11:00", 0.0, 0.0], ["2026-12-15 12:00", 0.0, 0.0], ["2026-12-15 13:00", 0.0, 0.0], ["2026-12-15 14:00", 0.0, 0.0], ["2026-12-15 15:00", 0.0, 0.0], ["2026-12-15 16:00", 0.0, 0.0], ["2026-12-15 17:00", 0.0, 0.0], ["2026-12-15 18:00", 0.0, 0.0], ["2026-12-15 19:00", 0.0, 0.0], ["2026-12-15 20:00", 0.0, 0.0], ["2026-12-15 21:00", 0.0, 0.0], ["2026-12-15 22:00", 0.0, 0.0], ["2026-12-15 23:00", 0.0, 0.0], ["2026-12-16 00:00", 0.0, 0.0], ["2026-12-16 01:00", 0.0, 0.0], ["2026-12-16 02:00", 0.0, 0.0], ["2026-12-16 03:00", 0.0, 0.0], ["2026-12-16 04:00", 0.0, 0.0], ["2026-12-16 05:00", 0.0, 0.0], ["2026-12-16 06:00", 0.0, 0.0], ["2026-12-16 07:00", 0.0, 0.0], ["2026-12-16 08:00", 0.0, 0.0], ["2026-12-16 09:00", 0.0, 0.0], ["2026-12-16 10:00", 0.0, 0.0], ["2026-12-16 11:00", 0.0, 0.0], ["2026-12-16 12:00", 0.0, 0.0], ["2026-12-16 13:00", 0.0, 0.0], ["2026-12-16 14:00", 0.0, 0.0], ["2026-12-16 15:00", 0.0, 0.0], ["2026-12-16 16:00", 0.0, 0.0], ["2026-12-16 17:00", 0.0, 0.0], ["2026-12-16 18:00", -951.6, 0.0], ["2026-12-16 19:00", 428.9, 246.6], ["2026-12-16 20:00", 895.1, 246.6], ["2026-12-16 21:00", -1319.9, -1319.9], ["2026-12-16 22:00", -1319.9, -1319.9], ["2026-12-16 23:00", -1319.9, -1319.9], ["2026-12-17 00:00", -1319.9, -1319.9], ["2026-12-17 01:00", -1319.9, -1319.9], ["2026-12-17 02:00", -1319.9, -1319.9], ["2026-12-17 03:00", -1319.9, -1319.9], ["2026-12-17 04:00", -1319.9, -1319.9], ["2026-12-17 05:00", -1319.9, -1319.9], ["2026-12-17 06:00", -1319.9, -1319.9], ["2026-12-17 07:00", -1319.9, -1319.9], ["2026-12-17 08:00", -1319.9, -1319.9], ["2026-12-17 09:00", -1319.9, -1319.9], ["2026-12-17 10:00", -1319.9, -1319.9], ["2026-12-17 11:00", -1319.9, -1319.9], ["2026-12-17 12:00", -1319.9, -1319.9], ["2026-12-17 13:00", -1319.9, -1319.9], ["2026-12-17 14:00", -1319.9, -1319.9], ["2026-12-17 15:00", -1319.9, -1319.9], ["2026-12-17 16:00", -1319.9, -1319.9], ["2026-12-17 17:00", -1319.9, -1319.9], ["2026-12-17 18:00", -1319.9, -1319.9], ["2026-12-17 19:00", -1319.9, -1319.9], ["2026-12-17 20:00", -1319.9, -1319.9], ["2026-12-17 21:00", 674.7, -668.9], ["2026-12-17 22:00", 925.9, -206.3], ["2026-12-17 23:00", 741.5, -206.3], ["2026-12-18 00:00", 510.7, -206.3], ["2026-12-18 01:00", -425.8, -425.8], ["2026-12-18 02:00", -425.8, -425.8], ["2026-12-18 03:00", -425.8, -425.8], ["2026-12-18 04:00", -425.8, -425.8], ["2026-12-18 05:00", -425.8, -425.8], ["2026-12-18 06:00", -425.8, -425.8], ["2026-12-18 07:00", -425.8, -425.8], ["2026-12-18 08:00", -425.8, -425.8], ["2026-12-18 09:00", 448.4, -425.8], ["2026-12-18 10:00", 2024.6, 129.2], ["2026-12-18 11:00", 2145.2, 129.2], ["2026-12-18 12:00", 2418.2, 129.2], ["2026-12-18 13:00", 2300.6, 787.8], ["2026-12-18 14:00", 2315.4, 787.8], ["2026-12-18 15:00", 2407.8, 787.8], ["2026-12-18 16:00", 2622.2, 787.8], ["2026-12-18 17:00", 3158.6, 787.8], ["2026-12-18 18:00", 3140.2, 787.8], ["2026-12-18 19:00", 2940.7, 787.8], ["2026-12-18 20:00", 3788.7, 787.8], ["2026-12-18 21:00", 2000.7, -868.9], ["2026-12-18 21:35", 2132.7, -868.9], ["2026-12-18 21:36", 1923.7, 490.3], ["2026-12-18 22:00", 2074.5, 490.3], ["2026-12-18 23:00", 1972.3, 490.3], ["2026-12-19 00:00", 1723.3, 490.3], ["2026-12-19 01:00", 1611.3, 490.3], ["2026-12-19 02:00", 1608.7, 490.3], ["2026-12-19 03:00", 1622.3, 490.3], ["2026-12-19 04:00", 1752.3, 490.3], ["2026-12-19 05:00", 1553.7, 490.3]], "today": "2026-12-19", "base": 50000.0, "cur": "美分"};
+const $=i=>document.getElementById(i);
+if(sessionStorage.w)$('warn').style.display='none';$('ok').onclick=()=>{$('warn').style.display='none';sessionStorage.w=1};
+const S=(x,d=2)=>{if(Math.abs(x)<.5*10**-d)x=0;return(x>0?'+':'')+x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
+const C=x=>x>=.005?'win':x<=-.005?'neg':'zero';
+let R=0;
+function curve(){const el=$('curve');let c=D.curve;if(R)c=c.filter(p=>Date.parse(D.today)-Date.parse(p[0].slice(0,10))<=R*864e5);
+ if(c.length<2){el.innerHTML='<p class="muted">還沒有資料</p>';return}
+ const W=Math.max(300,el.clientWidth),H=W<520?220:280,L=46,Z=8,T=12,E=24,pc=v=>v/D.base*100,ys=c.flatMap(p=>[pc(p[1]),pc(p[2])]);
+ let lo=Math.min(0,...ys),hi=Math.max(0,...ys);const raw=(hi-lo||1)/4,m=10**Math.floor(Math.log10(raw)),st=[1,2,2.5,5,10].map(k=>k*m).find(k=>k>=raw);
+ lo=Math.floor(lo/st+1e-9)*st;hi=Math.ceil(hi/st-1e-9)*st;const dp=st%1?(st*10%1?2:1):0;
+ const X=i=>L+i/(c.length-1)*(W-L-Z),Y=v=>T+(hi-v)/(hi-lo)*(H-T-E);let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="資金曲線">`;
+ for(let v=lo;v<=hi+st/2;v+=st){const z=Math.abs(v)<st/1e6;s+=`<line x1="${L}" x2="${W-Z}" y1="${Y(v)}" y2="${Y(v)}" stroke="${z?'#9aa0a6':'#e9ecf0'}"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${S(z?0:v,dp)}%</text>`}
+ const ds=[];c.forEach((p,i)=>{const d=p[0].slice(0,10);if(!ds.length||ds[ds.length-1][0]!==d)ds.push([d,i])});
+ let px=-99;const gap=Math.max(56,(W-L)/10);ds.forEach(([d,i],j)=>{if(X(i)-px<gap||X(i)>W-24)return;px=X(i);s+=`<text x="${X(i)}" y="${H-6}" text-anchor="${j?'middle':'start'}">${+d.slice(5,7)}/${+d.slice(8)}</text>`});
+ const ln=a=>c.map((p,i)=>`${X(i).toFixed(1)},${Y(pc(p[a])).toFixed(1)}`).join(' ');
+ s+=`<polyline points="${ln(1)}" fill="none" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round"/><polyline points="${ln(2)}" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+ <g id="hv" visibility="hidden"><line y1="${T}" y2="${H-E}" stroke="#57606a" stroke-dasharray="3 3"/><circle r="4" fill="#b45309" stroke="#fff" stroke-width="2"/><circle r="4" fill="#0b57d0" stroke="#fff" stroke-width="2"/></g></svg><div class="tip" hidden></div>`;
+ el.innerHTML=s;const g=el.querySelector('#hv'),tip=el.querySelector('.tip'),[l,b,q]=g.children;
+ el.onpointermove=e=>{const r=el.getBoundingClientRect(),i=Math.max(0,Math.min(c.length-1,Math.round(((e.clientX-r.left)/r.width*W-L)/(W-L-Z)*(c.length-1)))),p=c[i],x=X(i);
+  l.setAttribute('x1',x);l.setAttribute('x2',x);[[b,1],[q,2]].forEach(([o,a])=>{o.setAttribute('cx',x);o.setAttribute('cy',Y(pc(p[a])))});g.setAttribute('visibility','visible');
+  tip.hidden=false;tip.innerHTML=`${p[0].slice(5).replace('-','/')}<br>帳戶餘額 <b>${(D.base+p[2]).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><br>已實現 <b class="${C(p[2])}">${S(pc(p[2]))}%</b> (${S(p[2])})<br>含未實現 <b class="${C(p[1])}">${S(pc(p[1]))}%</b> (${S(p[1])})`;
+  const w=tip.offsetWidth;tip.style.left=Math.max(0,x/W*r.width+(x>W/2?-w-12:12))+'px'};
+ el.onpointerleave=()=>{g.setAttribute('visibility','hidden');tip.hidden=true}}
+document.querySelectorAll('#rng button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rng button').forEach(x=>x.classList.toggle('on',x===b));R=+b.dataset.r;curve()});
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(curve,150)});curve();
 let cur=new Date(D.today+'T00:00:00');cur.setDate(1);
-function cal(){const y=cur.getFullYear(),m=cur.getMonth();document.getElementById('ml').textContent=`${y}-${String(m+1).padStart(2,'0')}`;
- let h='週一 週二 週三 週四 週五'.split(' ').map(x=>`<div class="h">${x}</div>`).join('');
- const first=new Date(y,m,1);let pad=(first.getDay()+6)%7;if(pad<5)h+='<div></div>'.repeat(pad);
- const n=new Date(y,m+1,0).getDate();
- for(let d=1;d<=n;d++){const dt=new Date(y,m,d),wd=dt.getDay();if(wd==0||wd==6)continue;
-  const k=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,v=D.cal[k];let cls='c',body='';
-  if(v){if(!v.counted){cls+=' old';body=v.page?`<span class="muted">說明頁${v.entry?' · 有進場':''}</span>`:''}
-   else{const p=v.pnl||0;if(v.n){cls+=p>=0?' w':' l';body=`<b class="${p>=0?'win':'neg'}">${fmt(p)}</b>`}else body='<b class="muted">0.00</b>';
-    if(v.mf!=null&&v.mf<0)body+=`<div class="mf">最大浮虧 ${fmt(v.mf)}</div>`;if(v.n)body+=`<div class="muted">${v.n} 筆 · ${v.lots.toFixed(2)} 手</div>`}}
-  if(k==D.today)cls+=' t';
-  h+=v&&v.page&&localStorage.apxk?`<a class="${cls}" href="days/${k}.html"><span class="d">${d}</span>${body}</a>`:`<div class="${cls}"><span class="d">${d}</span>${body}</div>`}
- document.getElementById('cal').innerHTML=h}
-document.getElementById('pm').onclick=()=>{cur.setMonth(cur.getMonth()-1);cal()};
-document.getElementById('nm').onclick=()=>{cur.setMonth(cur.getMonth()+1);cal()};
-cal();
-</script><!--apx-ver:20261219090918--><script>(()=>{const K="index.html",V="20261219090918",U="ver.json";let busy=false;const Y='apxy:'+K;
+const open_=()=>{try{return localStorage.apxk||sessionStorage.apxk}catch(e){return 0}};
+function cal(){const y=cur.getFullYear(),m=cur.getMonth(),p2=n=>String(n).padStart(2,'0');$('ml').textContent=`${y}-${p2(m+1)}`;
+ let h='週一 週二 週三 週四 週五'.split(' ').map(x=>`<div class="h">${x}</div>`).join('')+'<div class="h wk" style="background:none">本週</div>',mt=0,mo=new Set,wk=0,wo=new Set,wn=0;const N=s=>s.size?`${s.size} 張單`:'';
+ const end=()=>{h+=`<div class="c wk"><span class="d">&nbsp;</span>${wn?`<b class="${C(wk)}">${S(wk)}</b><span class="m">${N(wo)}</span>`:''}</div>`;wk=wn=0;wo=new Set};
+ const n=new Date(y,m+1,0).getDate(),f=new Date(y,m,1).getDay();if(f>1&&f<6)h+='<div></div>'.repeat(f-1);let last=0;
+ for(let d=1;d<=n;d++){const wd=new Date(y,m,d).getDay();if(!wd||wd==6)continue;last=wd;
+  const k=`${y}-${p2(m+1)}-${p2(d)}`,v=D.cal[k];let c='c',b='';
+  if(v&&v.counted){if(v.n){c+=v.pnl>=0?' w':' x';b=`<b class="${C(v.pnl)}">${S(v.pnl)}</b><span class="m">${v.o.length?v.o.length+' 張單':''}</span>`;mt+=v.pnl;v.o.forEach(i=>{mo.add(i);wo.add(i)});wk+=v.pnl;wn+=v.n}else b='<span class="m">沒有出場</span>';
+   if(v.mf<0)b+=`<br><span class="m">最大浮虧 ${S(v.mf,0)}</span>`}else c+=' off';
+  if(k==D.today)c+=' t';const a=v&&v.page&&open_();
+  h+=`<${a?`a href="days/${k}.html"`:'div'} class="${c}"><span class="d">${d}</span>${b}</${a?'a':'div'}>`;if(wd==5)end()}
+ if(last&&last<5){h+='<div></div>'.repeat(5-last);end()}
+ $('cal').innerHTML=h;$('mt').innerHTML=mt||mo.size?`本月合計 <span class="${C(mt)}">${S(mt)}</span>${mo.size?' · '+N(mo):''}`:''}
+$('pm').onclick=()=>{cur.setMonth(cur.getMonth()-1);cal()};$('nm').onclick=()=>{cur.setMonth(cur.getMonth()+1);cal()};cal();
+</script><!--apx-ver:20261219141634--><script>(()=>{const K="index.html",V="20261219141634",U="ver.json";let busy=false;const Y='apxy:'+K;
 const y=sessionStorage.getItem(Y);if(y!==null){sessionStorage.removeItem(Y);setTimeout(()=>scrollTo(0,+y),50)}
 async function chk(){if(document.hidden||busy)return;busy=true;try{
  const j=await(await fetch(U+'?t='+Date.now(),{cache:'no-store'})).json();
