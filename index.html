@@ -1,5 +1,5 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>XAssault-Ultra · 實盤績效</title><style>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>XAssault-Ultra · 績效</title><style>
 .chart{width:100%;height:auto;display:block}.ax{font-size:11px;fill:#5f6368}.lv{font-size:11px;font-weight:700}.mkt{font-size:11.5px;font-weight:700}
 .no{font-size:11px;font-weight:700}.xt{font-size:11.5px;font-weight:700}.tagk{display:inline-block;width:16px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .dotk{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-2px}.evt{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}.evt th{text-align:left;color:#5f6368;font-weight:400;background:#f6f7f9;padding:6px 8px}.evt td{padding:5px 8px;border-bottom:1px solid #eef0f3;vertical-align:middle}.evt td:first-child{width:30px;line-height:0}.evt .t{color:#5f6368;width:56px}.evt .p{text-align:right;white-space:nowrap}.evt .h{color:#5f6368;padding-left:20px}.zp ol{list-style:none;padding-left:0!important}.zp li{display:flex;gap:6px}.zp li svg{flex:none;margin-top:2px}@media(max-width:700px){.evt .h{display:none}.evt td,.evt th{padding:5px 4px}}
@@ -13,128 +13,219 @@
 @media(max-width:700px){.ch-d{display:none}.ch-m{display:block}.ch-m .lv{font-size:12px}.ch-m .ax{font-size:11px}.ch-m .mkt{font-size:12px}
 .zp{border-left:0;border-right:0;padding:8px 0}.zp .zh,.zp ol{margin-left:10px;margin-right:10px}.zp ol{padding-left:20px}}
 
-:root{color-scheme:light;--ink:#1f2328;--ink2:#57606a;--line:#d8dde3;--soft:#f5f7f9;--pri:#0b57d0;--win:#1b7a3a;--neg:#c62828;--buy:#1d4ed8;--sell:#c01573}
-*{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",Arial,sans-serif;background:#eef1f4;color:var(--ink);font-size:14px;line-height:1.6;font-variant-numeric:tabular-nums}
-a{color:var(--pri);text-decoration:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
-header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-.bar{max-width:1080px;margin:0 auto;padding:0 14px;display:flex;align-items:center;gap:18px;min-height:48px}
-.brand{font-size:15px}nav{display:flex;gap:4px;align-self:stretch}nav a{display:flex;align-items:center;padding:0 10px;color:var(--ink2);border-bottom:2px solid transparent}
-nav a.on{color:var(--pri);border-color:var(--pri);font-weight:700}.upd{margin-left:auto;font-size:12px;color:var(--ink2);text-align:right}.upd.old{color:#8a4b00;background:#fff3e0;border-radius:3px;padding:2px 8px}
-main{max-width:1080px;margin:0 auto;padding:14px}section{margin-bottom:12px}
-.card,.hero,.kgrid,.lockcard{background:#fff;border:1px solid var(--line);border-radius:6px}.card{padding:16px}
-h2{margin:0 0 12px;font-size:16px;line-height:1.4}h3{margin:0 0 6px;font-size:14px}
-.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:18px 16px}
-.big{font-size:44px;font-weight:700;line-height:1.15;letter-spacing:-.5px}.sub{font-size:13px;color:var(--ink2)}.sub b{color:var(--ink)}
-.h-r{font-size:12px;color:var(--ink2);text-align:right;line-height:1.8}.st{font-size:13px;color:var(--ink2)}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#9aa0a6}.dot.win{background:var(--win)}.dot.neg{background:var(--neg)}
-.kgrid{display:grid;grid-template-columns:repeat(5,1fr);overflow:hidden}.k{padding:12px;border-left:1px solid var(--soft);min-width:0}
-.k b{display:block;font-size:18px;line-height:1.4}.k em{font-style:normal;font-size:12px;color:var(--ink2)}.l{display:block;font-size:12px;color:var(--ink2);font-weight:400}
-.win{color:var(--win)}.neg{color:var(--neg)}.zero{color:var(--ink2)}.muted{color:var(--ink2);font-size:12px;font-weight:400}p.muted{margin:8px 0 0}
-.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
-.seg{display:flex;gap:6px;align-items:center}.seg button{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:5px 12px;min-height:32px;cursor:pointer;font:inherit;font-size:12px}
-.seg button.on{background:var(--pri);border-color:var(--pri);color:#fff}.seg b{min-width:70px;text-align:center}
-.lg{display:flex;gap:16px;font-size:12px;color:var(--ink2);flex-wrap:wrap}.lg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
-.curve{position:relative;touch-action:pan-y}.curve svg{display:block;width:100%}.curve text{font-size:11px;fill:var(--ink2)}
-.tip{position:absolute;top:4px;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:4px;padding:6px 9px;font-size:12px;white-space:nowrap;box-shadow:0 2px 8px #0002}
-.cal{display:grid;grid-template-columns:repeat(5,1fr) .9fr;gap:4px}.cal .h{text-align:center;color:var(--ink2);font-size:12px}
-.cal .c{min-height:64px;border:1px solid #e6e9ed;border-radius:4px;padding:5px 7px;font-size:12px;line-height:1.45;color:var(--ink);min-width:0}
-.cal a.c:hover{border-color:var(--pri)}.cal .w{background:#e9f5ec;border-color:#b5dcbf}.cal .x{background:#fdecec;border-color:#f1b8b8}.cal .t{box-shadow:inset 0 0 0 2px var(--pri)}
-.cal .d{color:var(--ink2);display:block}.cal .off .d{color:#a5acb3}.cal b{display:block;font-size:14px}.cal .wk{background:var(--soft);border-color:transparent}.cal .m{color:var(--ink2);font-size:11px}
-.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--ink2);font-weight:400;background:var(--soft);padding:7px 8px;white-space:nowrap}
-td{padding:8px;border-bottom:1px solid #edf0f3;vertical-align:top}.r{text-align:right}.nw{white-space:nowrap}
-.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:3px;padding:1px 7px}.chip.buy{color:var(--buy);background:#e8eefd}.chip.sell{color:var(--sell);background:#fce8f3}
-.legs{display:flex;flex-wrap:wrap;gap:4px 6px}.leg{border:1px solid #e6e9ed;border-radius:3px;padding:1px 7px;font-size:12px;white-space:nowrap}.leg.on{border-style:dashed;border-color:#9aa0a6}.leg em{font-style:normal;color:var(--ink2);margin-left:4px}
-.pcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:10px}.pc{border:1px solid var(--line);border-left:3px solid var(--buy);border-radius:4px;padding:10px 12px}.pc.sell{border-left-color:var(--sell)}
-.pt{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pm{margin-left:auto;font-size:16px;font-weight:700}
-.pn{display:flex;gap:6px 18px;flex-wrap:wrap;margin-bottom:4px}.pn b{font-size:14px}
-.pb{position:relative;height:8px;background:#e9ecf0;border-radius:4px;margin:14px 0 12px}.pb s{position:absolute;top:0;height:8px}.pb .g{background:#8fcaa1}.pb .b{background:#eea3a3}
-i.t{display:inline-block;width:3px;height:14px;border-radius:1px;background:#1f2328}.pb i.t{position:absolute;top:-3px;margin-left:-1.5px}i.t.sl{background:var(--neg)}i.t.en{background:#7a828b}i.t.tg{background:#00897b}i.t.nw{width:10px;height:10px;border-radius:50%}.pb i.t.nw{top:-1px;margin-left:-5px;box-shadow:0 0 0 2px #fff}
-.key i.t{vertical-align:middle;margin:0 3px 0 8px}
-.sum{background:var(--soft);border-left:3px solid var(--pri);padding:10px 14px;margin-bottom:10px;line-height:1.7}
-.days{list-style:none;margin:0;padding:0;font-size:13px}.days li{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid #edf0f3}.days a{flex:none}.days span{color:var(--ink2)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.ul{font-size:13px;line-height:1.85;padding-left:20px;margin:6px 0}
-summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:12px}
-.btn{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:4px;background:var(--pri);color:#fff;font-size:13px}
-.lockcard{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;color:var(--ink);margin-bottom:12px}.lockcard:hover{border-color:var(--pri)}.lockcard h2{margin:0}.lockcard .btn{margin:0;flex:none}
-.lk{font-size:11px;font-weight:400;background:#fff3e0;color:#8a4b00;border-radius:3px;padding:1px 6px;margin-left:4px;vertical-align:middle}
-.foot{font-size:12px;color:var(--ink2);line-height:1.8;margin:10px 2px 30px}
-.modal{position:fixed;inset:0;background:#0007;display:flex;align-items:center;justify-content:center;z-index:9}.modal>div{max-width:520px;margin:16px;background:#fff;border-radius:6px;padding:20px;line-height:1.75}
-.modal h3{color:var(--neg);font-size:16px}.modal button{width:100%;margin-top:10px;padding:11px;border:0;border-radius:4px;background:var(--pri);color:#fff;font:inherit;cursor:pointer}
-@media(max-width:900px){.kgrid{grid-template-columns:repeat(3,1fr)}.k{border-top:1px solid var(--soft)}}
-@media(max-width:700px){main{padding:8px}.card{padding:12px}.bar{gap:8px;padding:0 10px}nav a{padding:0 6px}.upd{font-size:11px}.kgrid{grid-template-columns:repeat(2,1fr)}.h-r{text-align:left}.big{font-size:38px}
-.two{grid-template-columns:1fr}.pcs{grid-template-columns:1fr}.cal{grid-template-columns:repeat(5,1fr);gap:3px}.cal .wk{display:none}.cal .c{padding:4px;min-height:52px}.cal b{font-size:12px;letter-spacing:-.4px}.cal .m{display:none}
-.tchart{margin:0 -12px}.tchart .legend,.tchart .banner{margin-left:12px;margin-right:12px}.days li{display:block}.days a{display:block}
-.bt,.bt tbody{display:block}.bt tr{display:grid;grid-template-columns:auto auto 1fr;gap:2px 8px;padding:10px 0;border-bottom:1px solid #edf0f3}.bt tr:first-child{display:none}.bt td{border:0;padding:0;text-align:left}.bt td:nth-child(3){grid-column:1/3;grid-row:2}.bt td:nth-child(4){display:none}.bt td:nth-child(5){grid-column:1/4;grid-row:3}.bt td:nth-child(6){grid-column:3;grid-row:1/3;text-align:right}}
+:root{color-scheme:light;--ink:#161b22;--ink2:#565f6b;--line:#dfe3e8;--hair:#ebeef1;--bg:#f1f3f5;--soft:#f6f7f9;--bal:#1a5fc4;--win:#137333;--neg:#c62828;--winbg:#e6f3e9;--negbg:#fbe9e9;--buy:#1d4ed8;--sell:#b0126a;--tab:60px}
+*{box-sizing:border-box}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}:focus-visible{outline:2px solid var(--bal);outline-offset:2px}
+h1,h2,h3,p{margin:0}h2{font-size:16px;font-weight:700;line-height:1.4}h3{font-size:14px;margin-bottom:4px}
+.win{color:var(--win)}.neg{color:var(--neg)}.zero{color:var(--ink2)}.mu{color:var(--ink2);font-size:13px;font-weight:400}
+/* 頂欄、頁面切換 */
+.top{position:sticky;top:0;z-index:6;background:#fff;border-bottom:1px solid var(--line)}
+.top>div{max-width:1152px;margin:0 auto;padding:0 16px;height:52px;display:flex;align-items:center;gap:28px}
+.brand{font-weight:700;font-size:16px;letter-spacing:.2px;white-space:nowrap}
+.upd{margin-left:auto;font-size:12px;line-height:1.4;color:var(--ink2);text-align:right}.upd.old{color:#7a4300;background:#fdf0dc;border-radius:2px;padding:2px 7px}
+.tabs{display:flex;align-self:stretch;gap:4px}
+.tabs a{display:flex;align-items:center;gap:7px;padding:0 12px;text-decoration:none;white-space:nowrap;color:var(--ink2);border-bottom:3px solid transparent;border-top:3px solid transparent}
+.tabs a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}.tabs a:hover{color:var(--ink)}.tabs svg{display:none}
+.lk{font-size:12px;font-weight:400;line-height:1.5;color:#7a4300;background:#fdf0dc;border-radius:2px;padding:0 5px}
+/* 版面 */
+main{max-width:1152px;margin:0 auto;padding:16px}
+.cols{display:grid;gap:16px;align-items:start}.perf{grid-template-columns:minmax(0,1fr) 372px}.logic{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.col{display:grid;gap:16px;min-width:0}.wide{grid-column:1/-1}
+.box{background:#fff;border:1px solid var(--line);border-radius:4px;padding:18px 20px;min-width:0}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--ink2);line-height:1.7;margin-top:12px}
+.foot{font-size:13px;color:var(--ink2);line-height:1.8;margin:20px 4px 32px}.foot b{color:var(--ink);font-weight:700}
+/* 帳戶 */
+.st{display:flex;align-items:center;gap:2px 7px;font-size:13px;color:var(--ink2);flex-wrap:wrap}.st .qt{margin-left:auto}
+.dot{width:8px;height:8px;border-radius:50%;background:#8b939d;flex:none}.dot.win{background:var(--win)}.dot.neg{background:var(--neg)}
+.lab{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink2);white-space:nowrap}
+.lab i{width:14px;height:3px;background:var(--ink);flex:none}.lab i.b{background:var(--bal)}.lab i.u{height:11px;background:#bfe0c7}.lab i.u.neg{background:#f3c4c4}
+.net{margin-top:14px}.net .v{font-size:52px;font-weight:700;line-height:1.14;letter-spacing:-1px}
+.chg{font-size:16px;font-weight:700}.chg em{font-style:normal;font-weight:400;font-size:13px;color:var(--ink2);margin-left:8px}
+.eqn{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:14px;padding:11px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.eqn b{display:block;font-size:21px;line-height:1.4;letter-spacing:-.2px}.eqn>span{font-size:18px;line-height:1.6;color:var(--ink2)}
+.curve{position:relative;margin-top:14px;touch-action:pan-y;cursor:crosshair}.curve svg{display:block;width:100%}.curve text{font-size:12px;fill:var(--ink2)}
+.curve .dd text{fill:#3d4650;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.seg{display:flex;background:var(--bg);border-radius:4px;padding:3px}
+.seg button{border:0;background:none;border-radius:3px;min-height:36px;padding:0 14px;font-size:14px;color:var(--ink2)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 0 0 1px var(--line)}.rng{margin-top:10px}.rng button{flex:1}
+/* 兩格數字 */
+.two{display:grid;grid-template-columns:1fr 1fr;padding:0}.two>div{padding:14px 20px}.two>div+div{border-left:1px solid var(--hair)}
+.two b{display:block;font-size:22px;line-height:1.4}.two em{font-style:normal;font-size:13px;color:var(--ink2)}
+/* 每日 */
+.mn{display:flex;align-items:center;gap:2px}.mn b{font-size:14px;min-width:66px;text-align:center}
+.mn button{border:1px solid var(--line);background:#fff;border-radius:4px;width:40px;height:40px;font-size:18px;line-height:1}.mn button:disabled{opacity:.35;cursor:default}
+.hd+.hd{margin-bottom:8px}.dsum{margin:2px 0 0;font-size:13px;color:var(--ink2)}
+.days{list-style:none;margin:0;padding:0}.days li{border-top:1px solid var(--hair)}
+.dr{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:10px 0;min-height:56px;text-decoration:none}a.dr:hover .d{text-decoration:underline;text-underline-offset:3px}
+.days .d{font-weight:700;line-height:1.3}.days .d small{display:block;font-weight:400;font-size:12px;color:var(--ink2)}
+.days .a{font-size:16px;font-weight:700;text-align:right;min-width:82px}.days .m{display:block;font-size:12px;color:var(--ink2);line-height:1.4;margin-top:5px}
+.bar{display:block;height:6px}.bar i{display:block;height:6px;min-width:2px;border-radius:0 2px 2px 0}.bar .w{background:#4c9a63}.bar .x{background:#d66a6a}
+.days li.e,.days li.wk{display:flex;justify-content:space-between;min-height:40px;font-size:13px;color:var(--ink2);padding:8px 0}
+.days li.wk{background:var(--soft);padding:6px 8px;min-height:0;border-top:0}
+.more{display:block;width:100%;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:4px;margin-top:12px;font-size:14px;text-align:center;line-height:42px;text-decoration:none}.more:hover{background:var(--soft)}
+.cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.cal .h{text-align:center;font-size:12px;color:var(--ink2)}
+.cal .c{min-height:60px;border:1px solid var(--hair);border-radius:3px;padding:4px 3px;font-size:12px;line-height:1.45;color:#6b747f;min-width:0;text-decoration:none}
+.cal .c.w{background:var(--winbg);border-color:#b9dcc2}.cal .c.x{background:var(--negbg);border-color:#efc0c0}.cal .c.on{color:var(--ink)}.cal a.c:hover{border-color:var(--ink)}
+.cal b{display:block;font-size:12px;letter-spacing:-.5px;white-space:nowrap}.cal .c span{display:block;font-size:12px;color:var(--ink2);white-space:nowrap}
+/* 每月、名詞說明 */
+.ms{list-style:none;margin:8px 0 0;padding:0;font-size:13px}.ms li{border-top:1px solid var(--hair);padding:11px 0}.ms li:last-child{padding-bottom:0}.ms .a{display:flex;align-items:baseline;gap:10px;font-size:16px;font-weight:700}.ms .a span:last-child{min-width:64px;text-align:right}.ms .a .s{font-size:14px;font-weight:400}.ms .a b{margin-right:auto}
+.ms .l{display:flex;justify-content:space-between;gap:12px;margin-top:3px;color:var(--ink2)}.ms .l b{color:var(--ink)}.ms .l.s{font-size:12px;justify-content:flex-end;margin-top:0}
+.def{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:10px 0 0}.def>div{border-top:1px solid var(--hair);padding:10px 0}.def dt{font-size:14px;font-weight:700}.def dd{margin:2px 0 0;font-size:14px;line-height:1.7;color:#3d4650}
+/* 持倉 */
+.chip{display:inline-block;font-size:13px;font-weight:700;line-height:1.6;border-radius:2px;padding:0 7px;white-space:nowrap}.chip.buy{color:var(--buy);background:#e8eefd}.chip.sell{color:var(--sell);background:#fbe7f2}
+.safe{font-size:13px;color:var(--win);border:1px solid #9ccbaa;border-radius:2px;padding:0 6px;white-space:nowrap}
+.ho{padding-top:14px}.ho+.ho{margin-top:18px;border-top:1px solid var(--line)}.ht{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap}.ht b{font-size:15px}
+.hm{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;margin-top:12px}.hm .v{font-size:32px;font-weight:700;line-height:1.2;letter-spacing:-.4px}.hm .s{text-align:right}.hm .s .lab{justify-content:flex-end}.hm .s b{font-size:18px;display:block;line-height:1.35}
+.rail{margin:18px 0 4px}.rl{position:relative;height:18px;font-size:12px;line-height:18px;color:var(--ink2)}.rl span{position:absolute;white-space:nowrap}.rl b{color:var(--ink);font-weight:700}
+.rb{position:relative;height:8px;background:#e6e9ed;margin:6px 6px}.rb s{position:absolute;top:0;height:8px;background:#8cc79d}.rb s.x{background:#eaa2a2}
+.rb i{position:absolute;top:-4px;width:3px;height:16px;margin-left:-1.5px;background:#69727d}.rb i.sl{background:var(--neg)}.rb i.tg{background:#00796b}.rb i.nw{width:14px;height:14px;top:-3px;margin-left:-7px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px #fff}
+.pt{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.pt th{font-weight:400;font-size:12px;color:var(--ink2);text-align:right;padding:4px 0;border-bottom:1px solid var(--line);white-space:nowrap}.pt td{text-align:right;padding:8px 0;border-bottom:1px solid var(--hair);white-space:nowrap;vertical-align:top}
+.pt th:first-child,.pt td:first-child{text-align:left}.pt small{display:block;font-size:12px;color:var(--ink2)}
+/* 每張單 */
+.ords{margin-top:10px}.od{border-top:1px solid var(--hair)}
+.od>button{display:grid;grid-template-columns:auto minmax(0,1fr) auto 14px;gap:0 12px;align-items:center;width:100%;min-height:64px;padding:10px 0;border:0;background:none;text-align:left}
+.od .n{font-weight:700;line-height:1.4}.od .n small,.od .p small{display:block;font-weight:400;font-size:12px;color:var(--ink2)}.od .p{text-align:right;font-size:16px;font-weight:700;line-height:1.4}
+.od svg{width:14px;height:14px;transition:transform .15s}.od [aria-expanded=true] svg{transform:rotate(180deg)}
+.in{background:var(--soft);padding:6px 14px 10px;margin-bottom:12px}.in .pt{margin-top:0}.in .pt td{padding:6px 0;border-bottom-color:#e3e7eb}.in .pt tr:last-child td{border-bottom:0}
+.in p{font-size:12px;color:var(--ink2);border-top:1px solid var(--line);padding-top:8px}.in p a{display:inline-block;padding:6px 0;color:var(--bal)}
+/* 圖、每日說明 */
+.tchart{margin-top:12px}.tchart .evt{font-size:14px}.ch-d .ax,.ch-d .lv,.ch-d .mkt{font-size:12px}.tchart .legend{font-size:13px}
+.dl{list-style:none;margin:8px 0 0;padding:0;font-size:14px}.dl li{border-top:1px solid var(--hair)}.dl a{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:8px;padding:10px 0;color:#3d4650;line-height:1.65;text-decoration:none}.dl b{color:var(--ink)}.dl a:hover b{text-decoration:underline;text-underline-offset:3px}.dl i{font-style:normal;color:var(--ink2)}
+summary{cursor:pointer;font-weight:700;font-size:16px;min-height:24px}.how{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin-top:14px}.how ol{margin:0;padding-left:20px;font-size:14px;line-height:1.85}
+/* 警語 */
+.modal{position:fixed;inset:0;background:#161b2299;display:flex;align-items:center;justify-content:center;z-index:9}.modal>div{max-width:480px;margin:16px;background:#fff;border-radius:4px;padding:20px;line-height:1.75;font-size:14px}
+.modal h3{color:var(--neg);font-size:16px}.modal button{width:100%;min-height:46px;margin-top:14px;border:0;border-radius:4px;background:var(--ink);color:#fff;font-size:15px}
+@media(max-width:860px){.ch-d{display:none}.ch-m{display:block;max-width:560px;margin:0 auto}}
+@media(max-width:900px){
+ .perf,.logic{display:flex;flex-direction:column;align-items:stretch;gap:10px}.col{display:contents}.o1{order:1}.o2{order:2}.o3{order:3}.o4{order:4}.o5{order:5}
+ main{padding:0 0 calc(var(--tab) + env(safe-area-inset-bottom) + 12px)}
+ .box{border-width:1px 0;border-radius:0;padding:16px}.box.o1{border-top:0}.box.two{padding:0}.two>div{padding:14px 16px}.foot{margin:16px 16px 8px}.top>div{height:46px;gap:12px}
+ .tabs{position:fixed;z-index:7;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);gap:0;padding-bottom:env(safe-area-inset-bottom)}
+ .tabs a{flex:1;height:var(--tab);flex-direction:column;justify-content:center;gap:2px;font-size:13px;border-bottom:0;padding:0;position:relative}
+ .tabs a[aria-current]{border-top-color:var(--ink)}.tabs svg{display:block;width:22px;height:22px}.tabs .lk{position:absolute;top:4px;left:calc(50% + 17px)}
+ summary{min-height:40px;line-height:40px}.box:has(>details){padding-top:6px;padding-bottom:6px}.box>details[open]{padding-bottom:10px}:focus-visible{outline-offset:-2px}}
+@media(max-width:560px){
+ .st .qt{margin-left:auto}.net{margin-top:10px}.net .v{font-size:46px}.eqn{gap:4px;padding:10px 0}.eqn b{font-size:18px}.eqn>span{font-size:16px}.lab{font-size:12px;gap:5px}.net .lab{font-size:13px}
+ .two>div{padding:12px 16px}.seg button{min-height:40px}.rng button{padding:0 6px}.def,.how{grid-template-columns:1fr}
+ .tchart{margin-left:-12px;margin-right:-12px}.tchart .legend,.tchart .banner{margin:8px 12px 0}.tchart .evt td:first-child{padding-left:10px}.tchart .evt td:nth-child(5),.tchart .evt th:nth-child(5){padding-right:12px}
+ .in{margin-left:-16px;margin-right:-16px;margin-bottom:0;padding:6px 16px 12px}}
+@media(max-width:359px){.cal .c{padding:4px 2px}.cal b,.cal .c span{font-size:11px;letter-spacing:-.6px}.net .v{font-size:38px}.eqn b{font-size:15px}.lab{font-size:11px}.lab i{display:none}.two b{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.od svg{transition:none}}
 </style></head><body>
-<header><div class="bar"><b class="brand">XAssault-Ultra</b><nav><a href="index.html" class=on>績效</a><a href="logic.html">交易邏輯</a></nav>
-<span class="upd" id="upd" data-t="1797681862" data-open="0">更新 12/19 20:04</span></div></header>
-<main>
-<section class="hero"><div class="h-l"><div class="st"><i class="dot muted"></i>休市中 · 持倉中 1 張單</div>
-<div class="big win">+0.98%</div>
-<div class="sub">累計報酬率(已實現) · <b>+490.30</b> 美分</div></div>
-<div class="h-r"><div>MT5 · XAUUSD · 自 2026-12-14 起實盤 6 天</div>
-<div>百分比以本金 50,000 美分 計算</div><div>報價停在 12/19 05:56</div></div></section>
-<section class="kgrid"><div class="k"><span class="l">帳戶淨值</span><b>51,559.58</b><em>帳戶餘額+未實現損益</em></div><div class="k"><span class="l">帳戶餘額</span><b>50,490.30</b><em>只算已實現,已入袋的資金</em></div><div class="k"><span class="l">本月損益</span><b><span class="win">+490.30</span></b><em>+0.98%</em></div><div class="k"><span class="l">未實現損益</span><b><span class="win">+1,069.28</span></b><em>持倉中,剩 2 個倉位</em></div><div class="k" title="一張單=四個倉位;停損在同一個位置的加碼、對鎖單併入同一張單"><span class="l">交易單數</span><b>4</b><em>賺 1 · 賠 2 · 持倉中 1(已保本)</em></div></section>
-<section class="card"><div class="hd"><h2>資金曲線</h2><div class="seg" id="rng"><button data-r="7">7 天</button><button data-r="30">30 天</button><button data-r="0" class="on">全部</button></div></div>
-<div class="lg"><span><i style="background:#0b57d0"></i>已實現損益</span><span><i style="background:#b45309;height:2px"></i>含未實現損益</span></div>
-<div id="curve" class="curve"></div></section>
-<section class="card"><div class="hd"><h2>每日損益 <span class="muted" id="mt"></span></h2>
-<div class="seg"><button id="pm" aria-label="上一月">‹</button><b id="ml"></b><button id="nm" aria-label="下一月">›</button></div></div>
-<div class="cal" id="cal"></div><p class="muted">金額是當天的已實現損益(美分)。一張單=四個倉位,停損在同一個位置的加碼、對鎖單併入同一張單;一張單分兩天出場時,兩天都會列,合計只算一張。「最大浮虧」是當天持倉未實現虧損最多的時候。</p></section>
-<section class="card"><h2>每月報酬</h2><div class="tw"><table><tr><th>月份</th><th class="r">報酬率</th><th class="r">已實現損益</th><th class="r">賺錢天數</th><th class="r">最大回撤(已實現)</th></tr><tr><td class="nw">2026-12</td><td class="r"><span class="win">+0.98%</span></td><td class="r"><span class="win">+490.30</span></td><td class="r">2 / 3 天</td><td class="r">50,787.80 → 49,131.10<br><span class="muted">回調 1,656.70(3.26%) · 12/18 21:34</span></td></tr></table></div>
-<p class="muted">最大回撤(已實現):帳戶餘額從最高點,平倉後往下掉最多的一次;不含未實現損益與出入金。</p></section>
-<a class="lockcard" href="logic.html"><div><h2>交易邏輯 <span class="lk">需密碼</span></h2>
-<div class="sub">每張單現在的停損與出場目標、每張單的成績、進出場圖、為什麼沒做。</div></div><span class="btn">開啟 ›</span></a>
-<p class="foot">資料來源:MT5 實盤帳戶(帳號不公開)。時間皆為台灣時間,交易日從 06:00 起算。開盤中每 10 分鐘更新一次,有進場、出場或停損移動時提早更新;頁面開著會自動換成新版。<br>
-外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;過去績效不代表未來表現,本頁不構成投資建議。</p>
-<div id="warn" class="modal" role="dialog" aria-modal="true"><div><h3>投資風險警語</h3><p>外匯保證金及差價合約(CFD)交易採用槓桿操作,具有高度風險,可能導致損失超過原始投入資金,並非適合所有投資人。
+<header class="top"><div><span class="brand">XAssault-Ultra</span><nav class="tabs" aria-label="主選單"><a href="index.html" aria-current=page><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4v16h16M7.5 15l4-4.5 3 2.5L20 7"/></svg>績效</a><a href="logic.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3v3m0 9v4M5.5 6h5v9h-5zM16.5 5v4m0 7v5M14 9h5v7h-5z"/></svg>交易邏輯<span class=lk>需密碼</span></a></nav>
+<span class="upd" id="upd" data-t="1797686255" data-open="0">更新 12/19 21:17</span></div></header>
+<main><h1 hidden>績效</h1><div class="cols perf"><div class="col">
+<section class="box o1" aria-label="帳戶"><div class="st" id="st"></div>
+<div class="net"><div class="lab">累計報酬率(已實現)</div><div class="v" id="rt"></div><div class="chg"><span id="amt"></span><em>本金 50,000,實盤 6 天</em></div></div>
+<div class="eqn"><div><div class="lab"><i class="b"></i>帳戶餘額</div><b id="ba"></b></div><span>+</span><div><div class="lab"><i class="u" id="ui"></i>未實現損益</div><b id="fl"></b></div><span>=</span><div><div class="lab"><i></i>帳戶淨值</div><b id="eq"></b></div></div>
+<div class="curve" id="curve" tabindex="0" role="group" aria-label="資金曲線,左右方向鍵可逐點查看"></div>
+<div class="seg rng" id="rng" role="group" aria-label="曲線範圍"></div>
+<p class="note">藍線=已實現,黑線=再加上未實現損益。手指在曲線上滑動,上面的數字會換成那一刻的。</p></section>
+<section class="box o5"><details><summary>這些數字怎麼算</summary><dl class="def">
+<div><dt>一張單</dt><dd>四個倉位算一張單。停損在同一個位置的加碼和對鎖單,也併在同一張單裡。</dd></div>
+<div><dt>累計報酬率</dt><dd>已實現損益除以本金 50,000 美分。還沒出場的不算進去。</dd></div>
+<div><dt>已實現損益、帳戶餘額</dt><dd>已經出場、確定賺到或賠掉的金額;帳戶餘額只算這個。</dd></div>
+<div><dt>未實現損益、帳戶淨值</dt><dd>還在場上的單照最新報價算的賺賠,出場前會一直變動;帳戶淨值=帳戶餘額+未實現損益。</dd></div>
+<div><dt>最大回撤(已實現)</dt><dd>帳戶餘額從最高點,平倉後往下掉最多的一次。不含未實現損益與出入金。</dd></div>
+<div><dt>持倉中、已保本</dt><dd>持倉中=還沒全部出場。已保本=剩下的倉位就算全部碰到停損,整張單也不會賠(照停損價計算)。</dd></div>
+<div><dt>每日損益</dt><dd>當天已實現的損益。一張單分兩天出場時,兩天都會列,張數合計只算一張。</dd></div>
+<div><dt>最大浮虧</dt><dd>當天持倉中,未實現虧損最多的那一刻,不等於最後的結果。</dd></div></dl></details></section></div>
+<div class="col"><section class="box two o2" aria-label="本月損益與交易單數" id="two"></section>
+<section class="box o3"><div class="hd"><h2>每日損益</h2><div class="seg" id="dv" role="group" aria-label="顯示方式"><button data-v="cal" aria-pressed="true">月曆</button><button data-v="list" aria-pressed="false">列表</button></div></div>
+<div class="hd"><p class="dsum" id="dsum"></p><div class="mn" id="mn" hidden><button id="pm" aria-label="上一個月">‹</button><b id="ml"></b><button id="nm" aria-label="下一個月">›</button></div></div><div id="daily"></div></section>
+<section class="box o4"><h2>每月報酬</h2><ul class="ms" id="mrows"></ul><button class="more" id="mmore" hidden></button></section></div></div>
+<p class="foot"><b>風險提示</b> 外匯保證金及差價合約交易具高度風險,可能損失超過原始投入資金;過去績效不代表未來表現,本頁不構成投資建議。<br>
+資料來源:MT5 實盤帳戶(帳號不公開),商品 XAUUSD,自 2026-12-14 起記錄,金額單位美分。時間皆為台灣時間,交易日從 06:00 起算;開盤中每 10 分鐘更新一次,有進場、出場或停損移動時提早更新。</p>
+<div id="warn" class="modal" role="dialog" aria-modal="true" aria-labelledby="wt"><div><h3 id="wt">投資風險警語</h3><p>外匯保證金及差價合約(CFD)交易採用槓桿操作,具有高度風險,可能導致損失超過原始投入資金,並非適合所有投資人。
 本頁所示數據為特定帳戶之歷史交易紀錄,僅供參考,不代表未來績效,亦不構成任何投資建議。</p><button id="ok">我已了解,繼續瀏覽</button></div></div></main>
 <script>
 (()=>{const e=document.getElementById('upd'),t0=e.textContent;const f=()=>{const m=Math.floor(Date.now()/60000-e.dataset.t/60);
- const old=m>30;e.classList.toggle('old',old);e.textContent=!old?t0:e.dataset.open==='1'?`${t0} · 已經 ${m<120?m+' 分鐘':Math.floor(m/60)+' 小時'}沒有新資料`:`${t0} · 休市中`};
+ const old=m>30;e.classList.toggle('old',old&&e.dataset.open==='1');e.textContent=!old?t0:e.dataset.open==='1'?`${t0} · ${m<120?m+' 分鐘':Math.floor(m/60)+' 小時'}沒有新資料`:`${t0} · 休市中`};
 f();setInterval(f,30000)})();
-const D={"cal": {"2026-12-14": {"pnl": 0.0, "n": 0, "o": [], "mf": 0.0, "page": true, "counted": true}, "2026-12-15": {"pnl": 0.0, "n": 0, "o": [], "mf": 0.0, "page": true, "counted": true}, "2026-12-16": {"pnl": -1319.9, "n": 10, "o": [0], "mf": -1336.3, "page": true, "counted": true}, "2026-12-17": {"pnl": 894.1, "n": 5, "o": [1], "mf": -158.2, "page": true, "counted": true}, "2026-12-18": {"pnl": 916.1, "n": 10, "o": [2, 3], "mf": -18.6, "page": true, "counted": true}, "2026-12-19": {"pnl": 0.0, "n": 0, "o": [], "mf": 0.0, "page": false, "counted": true}}, "curve": [["2026-12-14 06:00", 0.0, 0.0], ["2026-12-14 21:00", 0.0, 0.0], ["2026-12-14 22:00", 0.0, 0.0], ["2026-12-14 23:00", 0.0, 0.0], ["2026-12-15 00:00", 0.0, 0.0], ["2026-12-15 01:00", 0.0, 0.0], ["2026-12-15 02:00", 0.0, 0.0], ["2026-12-15 03:00", 0.0, 0.0], ["2026-12-15 04:00", 0.0, 0.0], ["2026-12-15 05:00", 0.0, 0.0], ["2026-12-15 06:00", 0.0, 0.0], ["2026-12-15 07:00", 0.0, 0.0], ["2026-12-15 08:00", 0.0, 0.0], ["2026-12-15 09:00", 0.0, 0.0], ["2026-12-15 10:00", 0.0, 0.0], ["2026-12-15 11:00", 0.0, 0.0], ["2026-12-15 12:00", 0.0, 0.0], ["2026-12-15 13:00", 0.0, 0.0], ["2026-12-15 14:00", 0.0, 0.0], ["2026-12-15 15:00", 0.0, 0.0], ["2026-12-15 16:00", 0.0, 0.0], ["2026-12-15 17:00", 0.0, 0.0], ["2026-12-15 18:00", 0.0, 0.0], ["2026-12-15 19:00", 0.0, 0.0], ["2026-12-15 20:00", 0.0, 0.0], ["2026-12-15 21:00", 0.0, 0.0], ["2026-12-15 22:00", 0.0, 0.0], ["2026-12-15 23:00", 0.0, 0.0], ["2026-12-16 00:00", 0.0, 0.0], ["2026-12-16 01:00", 0.0, 0.0], ["2026-12-16 02:00", 0.0, 0.0], ["2026-12-16 03:00", 0.0, 0.0], ["2026-12-16 04:00", 0.0, 0.0], ["2026-12-16 05:00", 0.0, 0.0], ["2026-12-16 06:00", 0.0, 0.0], ["2026-12-16 07:00", 0.0, 0.0], ["2026-12-16 08:00", 0.0, 0.0], ["2026-12-16 09:00", 0.0, 0.0], ["2026-12-16 10:00", 0.0, 0.0], ["2026-12-16 11:00", 0.0, 0.0], ["2026-12-16 12:00", 0.0, 0.0], ["2026-12-16 13:00", 0.0, 0.0], ["2026-12-16 14:00", 0.0, 0.0], ["2026-12-16 15:00", 0.0, 0.0], ["2026-12-16 16:00", 0.0, 0.0], ["2026-12-16 17:00", 0.0, 0.0], ["2026-12-16 18:00", -951.6, 0.0], ["2026-12-16 19:00", 428.9, 246.6], ["2026-12-16 20:00", 895.1, 246.6], ["2026-12-16 21:00", -1319.9, -1319.9], ["2026-12-16 22:00", -1319.9, -1319.9], ["2026-12-16 23:00", -1319.9, -1319.9], ["2026-12-17 00:00", -1319.9, -1319.9], ["2026-12-17 01:00", -1319.9, -1319.9], ["2026-12-17 02:00", -1319.9, -1319.9], ["2026-12-17 03:00", -1319.9, -1319.9], ["2026-12-17 04:00", -1319.9, -1319.9], ["2026-12-17 05:00", -1319.9, -1319.9], ["2026-12-17 06:00", -1319.9, -1319.9], ["2026-12-17 07:00", -1319.9, -1319.9], ["2026-12-17 08:00", -1319.9, -1319.9], ["2026-12-17 09:00", -1319.9, -1319.9], ["2026-12-17 10:00", -1319.9, -1319.9], ["2026-12-17 11:00", -1319.9, -1319.9], ["2026-12-17 12:00", -1319.9, -1319.9], ["2026-12-17 13:00", -1319.9, -1319.9], ["2026-12-17 14:00", -1319.9, -1319.9], ["2026-12-17 15:00", -1319.9, -1319.9], ["2026-12-17 16:00", -1319.9, -1319.9], ["2026-12-17 17:00", -1319.9, -1319.9], ["2026-12-17 18:00", -1319.9, -1319.9], ["2026-12-17 19:00", -1319.9, -1319.9], ["2026-12-17 20:00", -1319.9, -1319.9], ["2026-12-17 21:00", 674.7, -668.9], ["2026-12-17 22:00", 925.9, -206.3], ["2026-12-17 23:00", 741.5, -206.3], ["2026-12-18 00:00", 510.7, -206.3], ["2026-12-18 01:00", -425.8, -425.8], ["2026-12-18 02:00", -425.8, -425.8], ["2026-12-18 03:00", -425.8, -425.8], ["2026-12-18 04:00", -425.8, -425.8], ["2026-12-18 05:00", -425.8, -425.8], ["2026-12-18 06:00", -425.8, -425.8], ["2026-12-18 07:00", -425.8, -425.8], ["2026-12-18 08:00", -425.8, -425.8], ["2026-12-18 09:00", 448.4, -425.8], ["2026-12-18 10:00", 2024.6, 129.2], ["2026-12-18 11:00", 2145.2, 129.2], ["2026-12-18 12:00", 2418.2, 129.2], ["2026-12-18 13:00", 2300.6, 787.8], ["2026-12-18 14:00", 2315.4, 787.8], ["2026-12-18 15:00", 2407.8, 787.8], ["2026-12-18 16:00", 2622.2, 787.8], ["2026-12-18 17:00", 3158.6, 787.8], ["2026-12-18 18:00", 3140.2, 787.8], ["2026-12-18 19:00", 2940.7, 787.8], ["2026-12-18 20:00", 3788.7, 787.8], ["2026-12-18 21:00", 2000.7, -868.9], ["2026-12-18 21:35", 2132.7, -868.9], ["2026-12-18 21:36", 1923.7, 490.3], ["2026-12-18 22:00", 2074.5, 490.3], ["2026-12-18 23:00", 1972.3, 490.3], ["2026-12-19 00:00", 1723.3, 490.3], ["2026-12-19 01:00", 1611.3, 490.3], ["2026-12-19 02:00", 1608.7, 490.3], ["2026-12-19 03:00", 1622.3, 490.3], ["2026-12-19 04:00", 1752.3, 490.3], ["2026-12-19 05:00", 1553.7, 490.3]], "today": "2026-12-19", "base": 50000.0, "cur": "美分"};
-const $=i=>document.getElementById(i);
-if(sessionStorage.w)$('warn').style.display='none';$('ok').onclick=()=>{$('warn').style.display='none';sessionStorage.w=1};
-const S=(x,d=2)=>{if(Math.abs(x)<.5*10**-d)x=0;return(x>0?'+':'')+x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
-const C=x=>x>=.005?'win':x<=-.005?'neg':'zero';
-let R=0;
-function curve(){const el=$('curve');let c=D.curve;if(R)c=c.filter(p=>Date.parse(D.today)-Date.parse(p[0].slice(0,10))<=R*864e5);
- if(c.length<2){el.innerHTML='<p class="muted">還沒有資料</p>';return}
- const W=Math.max(300,el.clientWidth),H=W<520?220:280,L=46,Z=8,T=12,E=24,pc=v=>v/D.base*100,ys=c.flatMap(p=>[pc(p[1]),pc(p[2])]);
- let lo=Math.min(0,...ys),hi=Math.max(0,...ys);const raw=(hi-lo||1)/4,m=10**Math.floor(Math.log10(raw)),st=[1,2,2.5,5,10].map(k=>k*m).find(k=>k>=raw);
- lo=Math.floor(lo/st+1e-9)*st;hi=Math.ceil(hi/st-1e-9)*st;const dp=st%1?(st*10%1?2:1):0;
- const X=i=>L+i/(c.length-1)*(W-L-Z),Y=v=>T+(hi-v)/(hi-lo)*(H-T-E);let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="資金曲線">`;
- for(let v=lo;v<=hi+st/2;v+=st){const z=Math.abs(v)<st/1e6;s+=`<line x1="${L}" x2="${W-Z}" y1="${Y(v)}" y2="${Y(v)}" stroke="${z?'#9aa0a6':'#e9ecf0'}"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${S(z?0:v,dp)}%</text>`}
- const ds=[];c.forEach((p,i)=>{const d=p[0].slice(0,10);if(!ds.length||ds[ds.length-1][0]!==d)ds.push([d,i])});
- let px=-99;const gap=Math.max(56,(W-L)/10);ds.forEach(([d,i],j)=>{if(X(i)-px<gap||X(i)>W-24)return;px=X(i);s+=`<text x="${X(i)}" y="${H-6}" text-anchor="${j?'middle':'start'}">${+d.slice(5,7)}/${+d.slice(8)}</text>`});
- const ln=a=>c.map((p,i)=>`${X(i).toFixed(1)},${Y(pc(p[a])).toFixed(1)}`).join(' ');
- s+=`<polyline points="${ln(1)}" fill="none" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round"/><polyline points="${ln(2)}" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
- <g id="hv" visibility="hidden"><line y1="${T}" y2="${H-E}" stroke="#57606a" stroke-dasharray="3 3"/><circle r="4" fill="#b45309" stroke="#fff" stroke-width="2"/><circle r="4" fill="#0b57d0" stroke="#fff" stroke-width="2"/></g></svg><div class="tip" hidden></div>`;
- el.innerHTML=s;const g=el.querySelector('#hv'),tip=el.querySelector('.tip'),[l,b,q]=g.children;
- el.onpointermove=e=>{const r=el.getBoundingClientRect(),i=Math.max(0,Math.min(c.length-1,Math.round(((e.clientX-r.left)/r.width*W-L)/(W-L-Z)*(c.length-1)))),p=c[i],x=X(i);
-  l.setAttribute('x1',x);l.setAttribute('x2',x);[[b,1],[q,2]].forEach(([o,a])=>{o.setAttribute('cx',x);o.setAttribute('cy',Y(pc(p[a])))});g.setAttribute('visibility','visible');
-  tip.hidden=false;tip.innerHTML=`${p[0].slice(5).replace('-','/')}<br>帳戶餘額 <b>${(D.base+p[2]).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><br>已實現 <b class="${C(p[2])}">${S(pc(p[2]))}%</b> (${S(p[2])})<br>含未實現 <b class="${C(p[1])}">${S(pc(p[1]))}%</b> (${S(p[1])})`;
-  const w=tip.offsetWidth;tip.style.left=Math.max(0,x/W*r.width+(x>W/2?-w-12:12))+'px'};
- el.onpointerleave=()=>{g.setAttribute('visibility','hidden');tip.hidden=true}}
-document.querySelectorAll('#rng button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rng button').forEach(x=>x.classList.toggle('on',x===b));R=+b.dataset.r;curve()});
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(curve,150)});curve();
-let cur=new Date(D.today+'T00:00:00');cur.setDate(1);
-const open_=()=>{try{return localStorage.apxk||sessionStorage.apxk}catch(e){return 0}};
-function cal(){const y=cur.getFullYear(),m=cur.getMonth(),p2=n=>String(n).padStart(2,'0');$('ml').textContent=`${y}-${p2(m+1)}`;
- let h='週一 週二 週三 週四 週五'.split(' ').map(x=>`<div class="h">${x}</div>`).join('')+'<div class="h wk" style="background:none">本週</div>',mt=0,mo=new Set,wk=0,wo=new Set,wn=0;const N=s=>s.size?`${s.size} 張單`:'';
- const end=()=>{h+=`<div class="c wk"><span class="d">&nbsp;</span>${wn?`<b class="${C(wk)}">${S(wk)}</b><span class="m">${N(wo)}</span>`:''}</div>`;wk=wn=0;wo=new Set};
- const n=new Date(y,m+1,0).getDate(),f=new Date(y,m,1).getDay();if(f>1&&f<6)h+='<div></div>'.repeat(f-1);let last=0;
- for(let d=1;d<=n;d++){const wd=new Date(y,m,d).getDay();if(!wd||wd==6)continue;last=wd;
-  const k=`${y}-${p2(m+1)}-${p2(d)}`,v=D.cal[k];let c='c',b='';
-  if(v&&v.counted){if(v.n){c+=v.pnl>=0?' w':' x';b=`<b class="${C(v.pnl)}">${S(v.pnl)}</b><span class="m">${v.o.length?v.o.length+' 張單':''}</span>`;mt+=v.pnl;v.o.forEach(i=>{mo.add(i);wo.add(i)});wk+=v.pnl;wn+=v.n}else b='<span class="m">沒有出場</span>';
-   if(v.mf<0)b+=`<br><span class="m">最大浮虧 ${S(v.mf,0)}</span>`}else c+=' off';
-  if(k==D.today)c+=' t';const a=v&&v.page&&open_();
-  h+=`<${a?`a href="days/${k}.html"`:'div'} class="${c}"><span class="d">${d}</span>${b}</${a?'a':'div'}>`;if(wd==5)end()}
- if(last&&last<5){h+='<div></div>'.repeat(5-last);end()}
- $('cal').innerHTML=h;$('mt').innerHTML=mt||mo.size?`本月合計 <span class="${C(mt)}">${S(mt)}</span>${mo.size?' · '+N(mo):''}`:''}
-$('pm').onclick=()=>{cur.setMonth(cur.getMonth()-1);cal()};$('nm').onclick=()=>{cur.setMonth(cur.getMonth()+1);cal()};cal();
-</script><!--apx-ver:20261219200422--><script>(()=>{const K="index.html",V="20261219200422",U="ver.json";let busy=false;const Y='apxy:'+K;
+
+const $=i=>document.getElementById(i),WD='日一二三四五六',p2=n=>String(n).padStart(2,'0');
+const F=(x,d=2)=>x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const S=(x,d=2)=>{if(Math.abs(x)<.5*10**-d)x=0;return(x>0?'+':'')+F(x,d)};
+const C=x=>x>=.005?'win':x<=-.005?'neg':'zero',N=(x,d=2,u='')=>`<span class="${C(x)}">${S(x,d)}${u}</span>`;
+const ymd=d=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`,md=k=>k.slice(5,10).replace('-','/'),wd=k=>'週'+WD[new Date(k.slice(0,10)+'T00:00').getDay()],tm=t=>md(t)+' '+t.slice(11);
+const lim=(box,btn,rows,n,txt)=>{const f=a=>{$(box).innerHTML=rows.slice(0,a?rows.length:n).join('');$(btn).hidden=a||rows.length<=n;$(btn).textContent=txt};$(btn).onclick=()=>f(true);f(false)};
+const seg=(id,f)=>$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;[...$(id).children].forEach(x=>x.setAttribute('aria-pressed',x===b));f(b.dataset)};
+const P={"base":50000.0,"cur":"美分","balance":50490.3,"equity":51559.58,"floating":1069.28,"total":490.2999999999997,"month":490.2999999999997,"months":{"2026-12":{"pnl":490.2999999999997,"win":2,"days":3}},"dd":{"2026-12":{"peak":50787.799999999996,"low":49131.1,"t":"2026-12-18 21:34","amt":1656.699999999997,"pct":3.2620038670704328}},"stats_start":"2026-12-14","today":"2026-12-19","running":6,"cal":{"2026-12-14":{"pnl":0.0,"n":0,"o":[],"mf":0.0,"page":true,"counted":true},"2026-12-15":{"pnl":0.0,"n":0,"o":[],"mf":0.0,"page":true,"counted":true},"2026-12-16":{"pnl":-1319.9,"n":10,"o":[0],"mf":-1336.3,"page":true,"counted":true},"2026-12-17":{"pnl":894.1,"n":5,"o":[1],"mf":-158.2,"page":true,"counted":true},"2026-12-18":{"pnl":916.1,"n":10,"o":[2,3],"mf":-18.6,"page":true,"counted":true},"2026-12-19":{"pnl":0.0,"n":0,"o":[],"mf":0.0,"page":false,"counted":true}},"curve":[["2026-12-14 06:00",0.0,0.0],["2026-12-14 21:00",0.0,0.0],["2026-12-14 22:00",0.0,0.0],["2026-12-14 23:00",0.0,0.0],["2026-12-15 00:00",0.0,0.0],["2026-12-15 01:00",0.0,0.0],["2026-12-15 02:00",0.0,0.0],["2026-12-15 03:00",0.0,0.0],["2026-12-15 04:00",0.0,0.0],["2026-12-15 05:00",0.0,0.0],["2026-12-15 06:00",0.0,0.0],["2026-12-15 07:00",0.0,0.0],["2026-12-15 08:00",0.0,0.0],["2026-12-15 09:00",0.0,0.0],["2026-12-15 10:00",0.0,0.0],["2026-12-15 11:00",0.0,0.0],["2026-12-15 12:00",0.0,0.0],["2026-12-15 13:00",0.0,0.0],["2026-12-15 14:00",0.0,0.0],["2026-12-15 15:00",0.0,0.0],["2026-12-15 16:00",0.0,0.0],["2026-12-15 17:00",0.0,0.0],["2026-12-15 18:00",0.0,0.0],["2026-12-15 19:00",0.0,0.0],["2026-12-15 20:00",0.0,0.0],["2026-12-15 21:00",0.0,0.0],["2026-12-15 22:00",0.0,0.0],["2026-12-15 23:00",0.0,0.0],["2026-12-16 00:00",0.0,0.0],["2026-12-16 01:00",0.0,0.0],["2026-12-16 02:00",0.0,0.0],["2026-12-16 03:00",0.0,0.0],["2026-12-16 04:00",0.0,0.0],["2026-12-16 05:00",0.0,0.0],["2026-12-16 06:00",0.0,0.0],["2026-12-16 07:00",0.0,0.0],["2026-12-16 08:00",0.0,0.0],["2026-12-16 09:00",0.0,0.0],["2026-12-16 10:00",0.0,0.0],["2026-12-16 11:00",0.0,0.0],["2026-12-16 12:00",0.0,0.0],["2026-12-16 13:00",0.0,0.0],["2026-12-16 14:00",0.0,0.0],["2026-12-16 15:00",0.0,0.0],["2026-12-16 16:00",0.0,0.0],["2026-12-16 17:00",0.0,0.0],["2026-12-16 18:00",-951.6,0.0],["2026-12-16 19:00",428.9,246.6],["2026-12-16 20:00",895.1,246.6],["2026-12-16 21:00",-1319.9,-1319.9],["2026-12-16 22:00",-1319.9,-1319.9],["2026-12-16 23:00",-1319.9,-1319.9],["2026-12-17 00:00",-1319.9,-1319.9],["2026-12-17 01:00",-1319.9,-1319.9],["2026-12-17 02:00",-1319.9,-1319.9],["2026-12-17 03:00",-1319.9,-1319.9],["2026-12-17 04:00",-1319.9,-1319.9],["2026-12-17 05:00",-1319.9,-1319.9],["2026-12-17 06:00",-1319.9,-1319.9],["2026-12-17 07:00",-1319.9,-1319.9],["2026-12-17 08:00",-1319.9,-1319.9],["2026-12-17 09:00",-1319.9,-1319.9],["2026-12-17 10:00",-1319.9,-1319.9],["2026-12-17 11:00",-1319.9,-1319.9],["2026-12-17 12:00",-1319.9,-1319.9],["2026-12-17 13:00",-1319.9,-1319.9],["2026-12-17 14:00",-1319.9,-1319.9],["2026-12-17 15:00",-1319.9,-1319.9],["2026-12-17 16:00",-1319.9,-1319.9],["2026-12-17 17:00",-1319.9,-1319.9],["2026-12-17 18:00",-1319.9,-1319.9],["2026-12-17 19:00",-1319.9,-1319.9],["2026-12-17 20:00",-1319.9,-1319.9],["2026-12-17 21:00",674.7,-668.9],["2026-12-17 22:00",925.9,-206.3],["2026-12-17 23:00",741.5,-206.3],["2026-12-18 00:00",510.7,-206.3],["2026-12-18 01:00",-425.8,-425.8],["2026-12-18 02:00",-425.8,-425.8],["2026-12-18 03:00",-425.8,-425.8],["2026-12-18 04:00",-425.8,-425.8],["2026-12-18 05:00",-425.8,-425.8],["2026-12-18 06:00",-425.8,-425.8],["2026-12-18 07:00",-425.8,-425.8],["2026-12-18 08:00",-425.8,-425.8],["2026-12-18 09:00",448.4,-425.8],["2026-12-18 10:00",2024.6,129.2],["2026-12-18 11:00",2145.2,129.2],["2026-12-18 12:00",2418.2,129.2],["2026-12-18 13:00",2300.6,787.8],["2026-12-18 14:00",2315.4,787.8],["2026-12-18 15:00",2407.8,787.8],["2026-12-18 16:00",2622.2,787.8],["2026-12-18 17:00",3158.6,787.8],["2026-12-18 18:00",3140.2,787.8],["2026-12-18 19:00",2940.7,787.8],["2026-12-18 20:00",3788.7,787.8],["2026-12-18 21:00",2000.7,-868.9],["2026-12-18 21:35",2132.7,-868.9],["2026-12-18 21:36",1923.7,490.3],["2026-12-18 22:00",2074.5,490.3],["2026-12-18 23:00",1972.3,490.3],["2026-12-19 00:00",1723.3,490.3],["2026-12-19 01:00",1611.3,490.3],["2026-12-19 02:00",1608.7,490.3],["2026-12-19 03:00",1622.3,490.3],["2026-12-19 04:00",1752.3,490.3],["2026-12-19 05:00",1553.7,490.3],["2026-12-19 05:56",1559.58,490.3]],"st":["muted","休市中 · 持倉中 1 張單(已保本)","報價停在 12/19 05:56"],"n":{"total":4,"win":1,"loss":2,"flat":0,"open":1,"safe":1},"score":"賺 1 · 賠 2 · 持倉中 1"};
+if(sessionStorage.w)$('warn').hidden=true;else $('ok').focus();$('ok').onclick=()=>{$('warn').hidden=true;sessionStorage.w=1};
+const pc=v=>v/P.base*100,off=P.balance-P.total,open_=()=>{try{return localStorage.apxk||sessionStorage.apxk}catch(e){return 0}};
+/* 帳戶:平常顯示現在,手指滑到曲線上就換成那一刻 */
+function head(p){const now=!p,re=now?P.total:p[2],fl=now?P.floating:p[1]-p[2],ba=now?P.balance:off+p[2];
+ $('st').innerHTML=now?`<i class="dot ${P.st[0]}"></i><span>${P.st[1]}</span><span class="qt">${P.st[2]}</span>`:`<i class="dot"></i><span>${md(p[0])} ${wd(p[0])} ${p[0].slice(11)} 那一刻的帳戶</span>`;
+ $('rt').innerHTML=N(pc(re),2,'%');$('amt').innerHTML=`${N(re)} ${P.cur}`;$('ba').textContent=F(ba);$('fl').innerHTML=N(fl);$('ui').className='u '+C(fl);$('eq').textContent=F(now?P.equity:ba+fl)}
+head();
+/* 資金曲線 */
+const tday=t=>{const d=new Date(t.replace(' ','T'));d.setHours(d.getHours()-6);return ymd(d)};
+const opts=[[1,'1 天'],[3,'3 天'],[7,'7 天'],[30,'30 天'],[90,'90 天']].filter(([n])=>n<P.running).slice(-4);let R=0;
+$('rng').innerHTML=[...opts,[0,'全部']].map(([n,t])=>`<button data-r="${n}" aria-pressed="${!n}">${t}</button>`).join('');
+const worst=Object.values(P.dd).reduce((a,d)=>!a||d.pct>a.pct?d:a,null);
+/* 點太多時每一小段只留頭尾與兩條線的最高最低,尖點不會不見 */
+const thin=(c,m)=>{if(c.length<=m*4)return c;const o=[],k=c.length/m;for(let i=0;i<m;i++){const b=c.slice(Math.floor(i*k),Math.floor((i+1)*k)),s=new Set([0,b.length-1]);
+ for(const a of [1,2]){let hi=0,lo=0;b.forEach((p,j)=>{if(p[a]>b[hi][a])hi=j;if(p[a]<b[lo][a])lo=j});s.add(hi);s.add(lo)}[...s].sort((x,y)=>x-y).forEach(j=>o.push(b[j]))}return o};
+let pick=()=>{},kb=-1,len=0;
+function curve(){const el=$('curve');let c=P.curve;
+ if(R&&c.length){const from=new Date(tday(c[c.length-1][0])+'T00:00');from.setDate(from.getDate()-R+1);const f=ymd(from),i=c.findIndex(p=>tday(p[0])>=f);c=c.slice(Math.max(0,i-1))}
+ const W=Math.max(260,el.clientWidth);c=thin(c,Math.floor(W/4));
+ if(c.length<2){el.innerHTML='<p class="note">還沒有資料</p>';len=0;return}
+ const H=W<560?226:372,Lx=5,Rx=W<560?44:52,T=10,E=24,ys=c.flatMap(p=>[pc(p[1]),pc(p[2])]);let lo=Math.min(0,...ys),hi=Math.max(0,...ys);
+ const raw=(hi-lo||1)/4,m=10**Math.floor(Math.log10(raw)),st=[1,2,2.5,5,10].map(k=>k*m).find(k=>k>=raw),dp=st%1?(st*10%1?2:1):0;
+ lo=lo<0&&lo>-.3*st?lo-.1*st:Math.floor(lo/st+1e-9)*st;hi=Math.ceil(hi/st-1e-9)*st;if(hi===lo)hi+=st;
+ const n=c.length-1,X=i=>Lx+i/n*(W-Lx-Rx),Y=v=>T+(hi-v)/(hi-lo)*(H-T-E),Z=v=>Y(pc(v)),pt=(i,v)=>`${X(i).toFixed(1)},${Z(v).toFixed(1)}`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="累計報酬率的走勢">`;
+ for(let v=Math.ceil(lo/st-1e-9)*st;v<=hi+st/2;v+=st){const z=Math.abs(v)<st/1e6,y=Y(v);s+=`<line x1="0" x2="${W-Rx+6}" y1="${y}" y2="${y}" stroke="${z?'#8b939d':'#e8ebee'}"${z?' stroke-dasharray="4 3"':''}/><text x="${W}" y="${y+4}" text-anchor="end">${z?'0':S(v,dp)}%</text>`}
+ const ds=[];c.forEach((p,i)=>{const d=tday(p[0]);if(!ds.length||ds[ds.length-1][0]!==d)ds.push([d,i])});if(R&&ds.length>1&&ds[1][1]===1)ds.shift();
+ let px=-99;const gap=Math.max(54,W/9);ds.forEach(([d,i])=>{const x=X(i);if(x-px<gap||x>W-Rx-16)return;px=x;s+=`<text x="${x<20?0:x}" y="${H-5}" text-anchor="${x<20?'start':'middle'}">${+d.slice(5,7)}/${+d.slice(8)}</text>`+(x>20?`<line x1="${x}" x2="${x}" y1="${H-E}" y2="${H-E+4}" stroke="#aab1ba"/>`:'')});
+ const ar=f=>'M'+c.map((p,i)=>pt(i,f(p[1],p[2]))).join('L')+'L'+c.map((p,i)=>pt(i,p[2])).reverse().join('L')+'Z',ln=a=>c.map((p,i)=>pt(i,p[a])).join(' ');
+ s+=`<path d="${ar(Math.max)}" fill="#cfe8d5"/><path d="${ar(Math.min)}" fill="#f6cfcf"/><polyline points="${ln(1)}" fill="none" stroke="#161b22" stroke-width="1.6" stroke-linejoin="round"/><polyline points="${ln(2)}" fill="none" stroke="#1a5fc4" stroke-width="2.5" stroke-linejoin="round"/>`+ddMark(c,X,Z,W,H,T,E,Rx)
+ +`<line class="vl" y1="${T}" y2="${H-E}" stroke="#565f6b" stroke-dasharray="3 3" visibility="hidden"/><circle class="a" r="4.5" fill="#161b22" stroke="#fff" stroke-width="2"/><circle class="b" r="4.5" fill="#1a5fc4" stroke="#fff" stroke-width="2"/></svg>`;
+ el.innerHTML=s;const vl=el.querySelector('.vl'),a=el.querySelector('.a'),b=el.querySelector('.b');len=c.length;kb=-1;
+ const at=i=>[[a,1],[b,2]].forEach(([o,k])=>{o.setAttribute('cx',X(i));o.setAttribute('cy',Z(c[i][k]))});at(n);
+ pick=i=>{if(i==null){vl.setAttribute('visibility','hidden');at(n);head();return}vl.setAttribute('visibility','visible');vl.setAttribute('x1',X(i));vl.setAttribute('x2',X(i));at(i);head(c[i])};
+ const mv=e=>{const r=el.getBoundingClientRect();pick(Math.max(0,Math.min(n,Math.round(((e.clientX-r.left)/r.width*W-Lx)/(W-Lx-Rx)*n))))};
+ el.onpointermove=mv;el.onpointerdown=mv;el.onpointerleave=el.onpointercancel=()=>pick(null)}
+/* 最大回撤:灰色括號標出高點到低點,文字找一個不壓到線的位置 */
+function ddMark(c,X,Z,W,H,T,E,Rx){if(!worst||worst.pct<.005)return'';const pk=worst.peak-P.base,lw=worst.low-P.base;let i=-1;c.forEach((p,j)=>{if(p[0]>=worst.t&&i<0&&Math.abs(p[2]-lw)<1)i=j});
+ if(i<1)return'';let k=i;while(k>0&&Math.abs(c[k][2]-pk)>=1)k--;if(Math.abs(c[k][2]-pk)>=1)return'';
+ const x=X(i),x0=X(k),y0=Z(pk),y1=Z(lw),tx=`最大回撤 ${F(worst.pct)}%`,w=W<560?104:112,bx=x+6,pts=[];
+ c.forEach((p,j)=>{for(const a of [1,2]){pts.push([X(j),Z(p[a])]);if(j)for(let q=1;q<6;q++){const o=c[j-1];pts.push([X(j-1)+(X(j)-X(j-1))*q/6,Z(o[a]+(p[a]-o[a])*q/6)])}}});
+ let best=null;for(let cy=T+14;cy<=H-E-6;cy+=6)for(const l of [bx-w+6,bx-w/2,bx-4,bx-w-10,bx+8]){if(l<2||l+w>W-Rx+4)continue;
+  const hit=pts.filter(([a,b])=>a>l-3&&a<l+w+3&&b>cy-14&&b<cy+6).length,far=Math.min(Math.abs(cy-12-y1),Math.abs(y0-cy))+Math.abs(l+w/2-bx)*.35+(cy<y1?18:0),sc=hit*40+far;if(!best||sc<best.sc)best={sc,l,cy}}
+ if(!best)return'';return`<g class="dd"><path d="M${x0.toFixed(1)},${y0.toFixed(1)}H${(bx+4).toFixed(1)}" fill="none" stroke="#7b8591" stroke-dasharray="2 3"/><path d="M${(bx-3).toFixed(1)},${y0.toFixed(1)}h6m-3,0V${y1.toFixed(1)}m-3,0h6" fill="none" stroke="#565f6b" stroke-width="1.3"/><text x="${(best.l+w/2).toFixed(1)}" y="${best.cy}" text-anchor="middle">${tx}</text></g>`}
+$('curve').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(e.key==='Escape'){kb=-1;pick(null)}if(!d||!len)return;e.preventDefault();kb=Math.max(0,Math.min(len-1,(kb<0?len-1:kb)+d));pick(kb)};
+$('curve').onblur=()=>{kb=-1;pick(null)};seg('rng',d=>{R=+d.r;curve()});
+/* 本月、單數 */
+$('two').innerHTML=`<div><div class="lab">本月損益</div><b>${N(P.month)}</b><em>${S(pc(P.month))}% · 已實現</em></div><div><div class="lab">交易單數</div><b>${P.n.total} 張</b><em>${P.score}</em></div>`;
+/* 每日損益 */
+const MS=[];for(let d=new Date(P.stats_start.slice(0,7)+'-01T00:00');d<=new Date(P.today+'T00:00');d.setMonth(d.getMonth()+1))MS.push(ymd(d).slice(0,7));
+let mi=MS.length-1,dv='cal',all=false;
+const dow=k=>new Date(k+'T00:00').getDay(),mon=k=>{const d=new Date(k+'T00:00');d.setDate(d.getDate()-(d.getDay()+6)%7);return ymd(d)},go=k=>P.cal[k].page&&open_();
+function daily(){const M=MS[mi],ks=Object.keys(P.cal).filter(k=>k.startsWith(M)&&P.cal[k].counted&&(P.cal[k].n||dow(k)%6)).sort().reverse();
+ const ex=ks.filter(k=>P.cal[k].n),tot=a=>a.reduce((s,k)=>s+P.cal[k].pnl,0),os=new Set(ex.flatMap(k=>P.cal[k].o)).size,num=v=>v.o.length?v.o.length+' 張單':'';
+ $('ml').textContent=M;$('mn').hidden=MS.length<2;$('pm').disabled=mi===0;$('nm').disabled=mi===MS.length-1;
+ $('dsum').innerHTML=`${MS.length<2?M+' ':''}合計 ${N(tot(ex))}${os?` · ${os} 張單`:''}`;
+ if(dv==='cal'){const [y,m]=M.split('-').map(Number),n=new Date(y,m,0).getDate(),f=new Date(y,m-1,1).getDay();let h=[...'一二三四五'].map(x=>`<div class="h">週${x}</div>`).join('');if(f>1&&f<6)h+='<div></div>'.repeat(f-1);
+  for(let d=1;d<=n;d++){const w=new Date(y,m-1,d).getDay();if(!(w%6))continue;const k=`${M}-${p2(d)}`,v=P.cal[k],on=v&&v.counted,a=on&&go(k);h+=`<${a?`a href="days/${k}.html"`:'div'} class="c${on?' on':''}${on&&v.n?v.pnl>=0?' w':' x':''}">${d}${on&&v.n?`<b class="${C(v.pnl)}">${S(v.pnl,Math.abs(v.pnl)<1e4?2:0)}</b><span>${num(v)}</span>`:on?'<span>沒有出場</span>':''}</${a?'a':'div'}>`}
+  $('daily').innerHTML=`<div class="cal">${h}</div>`;return}
+ const mx=Math.max(1,...ex.map(k=>Math.abs(P.cal[k].pnl))),wks=new Set(ks.map(mon)).size;let rows=[],run=[],lw='';
+ const flush=()=>{if(run.length){const a=run[run.length-1],b=run[0];rows.push(`<li class="e"><span>${a===b?`${md(a)} ${wd(a)}`:md(a)+' ~ '+md(b)}</span><span>沒有出場</span></li>`);run=[]}};
+ ks.forEach(k=>{const v=P.cal[k],w=mon(k);if(wks>1&&w!==lw){flush();lw=w;const t=ex.filter(x=>mon(x)===w);rows.push(`<li class="wk"><span>${md(w)} 這一週</span><span>${t.length?N(tot(t)):'沒有出場'}</span></li>`)}
+  if(!v.n){run.push(k);return}flush();const a=go(k);
+  rows.push(`<li><${a?`a href="days/${k}.html"`:'div'} class="dr"><span class="d">${md(k)}<small>${wd(k)}</small></span><span><span class="bar"><i class="${v.pnl>=0?'w':'x'}" style="width:${(Math.abs(v.pnl)/mx*100).toFixed(1)}%"></i></span><span class="m">${[num(v),v.mf<0?`最大浮虧 ${S(v.mf,0)}`:''].filter(Boolean).join(' · ')}</span></span><span class="a">${N(v.pnl)}</span></${a?'a':'div'}></li>`)});flush();
+ const cut=!all&&rows.length>12?10:rows.length;
+ $('daily').innerHTML=rows.length?`<ul class="days">${rows.slice(0,cut).join('')}</ul>${cut<rows.length?'<button class="more" id="more">顯示這個月其他日子</button>':''}`:'<p class="note">這個月還沒有紀錄</p>';
+ if($('more'))$('more').onclick=()=>{all=true;daily()}}
+$('pm').onclick=()=>{mi--;all=false;daily()};$('nm').onclick=()=>{mi++;all=false;daily()};seg('dv',d=>{dv=d.v;daily()});daily();
+/* 每月 */
+const mr=Object.entries(P.months).sort().reverse().map(([k,v])=>{const d=P.dd[k];return`<li><div class="a"><b>${k}</b><span class="s">${N(v.pnl)}</span>${N(pc(v.pnl),2,'%')}</div><div class="l"><span>賺錢天數</span><b>${v.win} / ${v.days} 天</b></div><div class="l"><span>最大回撤(已實現)</span><b>${d?F(d.pct)+'%':'沒有'}</b></div>${d?`<div class="l s"><span>${F(d.peak)} → ${F(d.low)},回調 ${F(d.amt)}</span></div>`:''}</li>`});
+lim('mrows','mmore',mr.length?mr:['<li>還沒有出場紀錄</li>'],6,'顯示更早的月份');
+curve();let cw=$('curve').clientWidth;new ResizeObserver(()=>{const w=$('curve').clientWidth;if(w&&w!==cw){cw=w;curve()}}).observe($('curve'));
+</script><!--apx-ver:20261219211735--><script>(()=>{const K="index.html",V="20261219211735",U="ver.json";let busy=false;const Y='apxy:'+K;
 const y=sessionStorage.getItem(Y);if(y!==null){sessionStorage.removeItem(Y);setTimeout(()=>scrollTo(0,+y),50)}
 async function chk(){if(document.hidden||busy)return;busy=true;try{
  const j=await(await fetch(U+'?t='+Date.now(),{cache:'no-store'})).json();
