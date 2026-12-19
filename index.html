@@ -67,7 +67,7 @@ summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:12px}
 .bt,.bt tbody{display:block}.bt tr{display:grid;grid-template-columns:auto auto 1fr;gap:2px 8px;padding:10px 0;border-bottom:1px solid #edf0f3}.bt tr:first-child{display:none}.bt td{border:0;padding:0;text-align:left}.bt td:nth-child(3){grid-column:1/3;grid-row:2}.bt td:nth-child(4){display:none}.bt td:nth-child(5){grid-column:1/4;grid-row:3}.bt td:nth-child(6){grid-column:3;grid-row:1/3;text-align:right}}
 </style></head><body>
 <header><div class="bar"><b class="brand">XAssault-Ultra</b><nav><a href="index.html" class=on>績效</a><a href="logic.html">交易邏輯</a></nav>
-<span class="upd" id="upd" data-t="1797660994" data-open="0">更新 12/19 14:16</span></div></header>
+<span class="upd" id="upd" data-t="1797661017" data-open="0">更新 12/19 14:16</span></div></header>
 <main>
 <section class="hero"><div class="h-l"><div class="st"><i class="dot muted"></i>休市中 · 持倉中 1 張單</div>
 <div class="big win">+0.98%</div>
@@ -134,7 +134,7 @@ function cal(){const y=cur.getFullYear(),m=cur.getMonth(),p2=n=>String(n).padSta
  if(last&&last<5){h+='<div></div>'.repeat(5-last);end()}
  $('cal').innerHTML=h;$('mt').innerHTML=mt||mo.size?`本月合計 <span class="${C(mt)}">${S(mt)}</span>${mo.size?' · '+N(mo):''}`:''}
 $('pm').onclick=()=>{cur.setMonth(cur.getMonth()-1);cal()};$('nm').onclick=()=>{cur.setMonth(cur.getMonth()+1);cal()};cal();
-</script><!--apx-ver:20261219141634--><script>(()=>{const K="index.html",V="20261219141634",U="ver.json";let busy=false;const Y='apxy:'+K;
+</script><!--apx-ver:20261219141657--><script>(()=>{const K="index.html",V="20261219141657",U="ver.json";let busy=false;const Y='apxy:'+K;
 const y=sessionStorage.getItem(Y);if(y!==null){sessionStorage.removeItem(Y);setTimeout(()=>scrollTo(0,+y),50)}
 async function chk(){if(document.hidden||busy)return;busy=true;try{
  const j=await(await fetch(U+'?t='+Date.now(),{cache:'no-store'})).json();
