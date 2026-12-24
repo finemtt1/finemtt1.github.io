@@ -115,7 +115,7 @@ summary{cursor:pointer;font-weight:700;font-size:16px;min-height:24px}.how{displ
 @media(prefers-reduced-motion:reduce){.od svg{transition:none}}
 </style></head><body>
 <header class="top"><div><span class="brand">XAssault-Ultra</span><nav class="tabs" aria-label="主選單"><a href="index.html" aria-current=page><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4v16h16M7.5 15l4-4.5 3 2.5L20 7"/></svg>績效</a><a href="logic.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3v3m0 9v4M5.5 6h5v9h-5zM16.5 5v4m0 7v5M14 9h5v7h-5z"/></svg>交易邏輯<span class=lk>需密碼</span></a></nav>
-<span class="upd" id="upd" data-t="1798138201" data-open="1">更新 12/25 02:50</span></div></header>
+<span class="upd" id="upd" data-t="1798138801" data-open="1">更新 12/25 03:00</span></div></header>
 <main><h1 hidden>績效</h1><div class="cols perf"><div class="col">
 <section class="box o1" aria-label="帳戶"><div class="st" id="st"></div>
 <div class="net"><div class="lab">累計報酬率(已實現)</div><div class="v" id="rt"></div><div class="chg"><span id="amt"></span><em>本金 50,000,實盤 11 天</em></div></div>
@@ -225,7 +225,7 @@ $('pm').onclick=()=>{mi--;all=false;daily()};$('nm').onclick=()=>{mi++;all=false
 const mr=Object.entries(P.months).sort().reverse().map(([k,v])=>{const d=P.dd[k];return`<li><div class="a"><b>${k}</b><span class="s">${N(v.pnl)}</span>${N(pc(v.pnl),2,'%')}</div><div class="l"><span>賺錢天數</span><b>${v.win} / ${v.days} 天</b></div><div class="l"><span>最大回撤(已實現)</span><b>${d?F(d.pct)+'%':'沒有'}</b></div>${d?`<div class="l s"><span>${F(d.peak)} → ${F(d.low)},回調 ${F(d.amt)}</span></div>`:''}</li>`});
 lim('mrows','mmore',mr.length?mr:['<li>還沒有出場紀錄</li>'],6,'顯示更早的月份');
 curve();let cw=$('curve').clientWidth;new ResizeObserver(()=>{const w=$('curve').clientWidth;if(w&&w!==cw){cw=w;curve()}}).observe($('curve'));
-</script><!--apx-ver:20261225025001--><script>(()=>{const K="index.html",V="20261225025001",U="ver.json";let busy=false;const Y='apxy:'+K;
+</script><!--apx-ver:20261225030001--><script>(()=>{const K="index.html",V="20261225030001",U="ver.json";let busy=false;const Y='apxy:'+K;
 const y=sessionStorage.getItem(Y);if(y!==null){sessionStorage.removeItem(Y);setTimeout(()=>scrollTo(0,+y),50)}
 async function chk(){if(document.hidden||busy)return;busy=true;try{
  const j=await(await fetch(U+'?t='+Date.now(),{cache:'no-store'})).json();
